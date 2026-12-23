@@ -20,4 +20,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "AndroidGames"
-include(":common", ":slide", ":dodge", ":pairs")
+include(":common", ":slide", ":dodge", ":pairs", ":chess", ":checkers", ":sudoku", ":wordsearch")

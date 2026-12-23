@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Word Search</string>
+    <string name="theme">Theme: %1$s</string>
+    <string name="hint">Drag across a word, from its first letter to its last</string>
+    <string name="found">Words found: %1$d/%2$d</string>
+    <string name="all_found">All found in %1$s!</string>
+</resources>

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Chess</string>
+    <string name="move_number">Move %1$d</string>
+    <string name="hint">You\'re White. Tap a piece, then tap where it should go.</string>
+    <string name="your_move">Your move</string>
+    <string name="white_to_move">White to move</string>
+    <string name="black_to_move">Black to move</string>
+    <string name="check">Check! %1$s</string>
+    <string name="choose_piece">Choose what your pawn becomes</string>
+    <string name="you_win">Checkmate. You win!</string>
+    <string name="phone_wins">Checkmate. The phone wins.</string>
+    <string name="white_wins">Checkmate. White wins!</string>
+    <string name="black_wins">Checkmate. Black wins!</string>
+    <string name="stalemate">Stalemate. It\'s a draw.</string>
+    <string name="fifty_moves">Draw: 50 moves with no capture or pawn move.</string>
+    <string name="repetition">Draw: the same position came up three times.</string>
+    <string name="no_material">Draw: neither side can checkmate.</string>
+</resources>

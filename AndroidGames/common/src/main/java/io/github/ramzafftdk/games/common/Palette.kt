@@ -17,4 +17,7 @@ object Palette {
     val TEAL = 0xFF3DD9D6.toInt()
     val PINK = 0xFFFF7EB6.toInt()
     val LIME = 0xFFC6E05A.toInt()
+    val SQUARE_LIGHT = 0xFFDCE3EC.toInt()
+    val SQUARE_DARK = 0xFF7A8BA8.toInt()
+    val PIECE_DARK = 0xFF1B1F2A.toInt()
 }

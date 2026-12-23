@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Sudoku</string>
+    <string name="making">Making a puzzle…</string>
+    <string name="hint">Tap a square, then a number. Each row, column and box needs 1 to 9.</string>
+    <string name="notes_hint">Notes are on: numbers go in small, as reminders</string>
+    <string name="clash">That number is already in its row, column or box</string>
+    <string name="solved">Solved in %1$s!</string>
+    <string name="notes">Notes</string>
+    <string name="erase">Erase</string>
+</resources>

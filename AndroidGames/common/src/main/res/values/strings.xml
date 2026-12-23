@@ -4,4 +4,16 @@
     <string name="best">Best: %1$d</string>
     <string name="best_none">Best: –</string>
     <string name="new_best">New best!</string>
+    <string name="undo">Undo</string>
+    <string name="time">Time: %1$s</string>
+    <string name="best_time">Best: %1$s</string>
+    <string name="best_time_none">Best: –</string>
+    <string name="thinking">The phone is thinking…</string>
+    <string name="mode_phone_easy">Vs phone: easy</string>
+    <string name="mode_phone_hard">Vs phone: hard</string>
+    <string name="mode_two_players">2 players</string>
+    <string name="easy">Easy</string>
+    <string name="medium">Medium</string>
+    <string name="hard">Hard</string>
+    <string name="wins_vs_phone">Wins vs phone: %1$d</string>
 </resources>

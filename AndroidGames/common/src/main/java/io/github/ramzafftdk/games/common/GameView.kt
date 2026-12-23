@@ -87,6 +87,60 @@ abstract class GameView(context: Context) : View(context) {
         paint.textAlign = Paint.Align.CENTER
         drawText(text, x, y - (paint.descent() + paint.ascent()) / 2f, paint)
     }
+
+    /** Like [drawCentredText], but shrinks the text if it would be wider than [maxWidth]. */
+    protected fun Canvas.drawFittedText(text: String, x: Float, y: Float, paint: Paint, maxWidth: Float) {
+        val size = paint.textSize
+        val width = paint.measureText(text)
+        if (width > maxWidth) paint.textSize = size * maxWidth / width
+        drawCentredText(text, x, y, paint)
+        paint.textSize = size
+    }
+
+    /** How tall the title, stats and status lines drawn by [drawHeader] are. */
+    protected val headerHeight: Float
+        get() = dp(44f) + sp(66f)
+
+    /**
+     * Draws the game's title, a line of stats and a status line, centred between [left] and [right]
+     * and starting at [top]. Long lines shrink to fit.
+     */
+    protected fun drawHeader(
+        canvas: Canvas, paint: Paint, left: Float, right: Float, top: Float,
+        title: String, stats: String, status: String, statusColour: Int,
+    ) {
+        val margin = dp(16f)
+        val centre = (left + right) / 2f
+        val maxWidth = right - left - 2 * margin
+        var y = top + margin + sp(15f)
+        paint.textSize = sp(30f)
+        paint.color = Palette.TEXT
+        canvas.drawFittedText(title, centre, y, paint, maxWidth)
+        y += sp(15f) + dp(10f) + sp(9f)
+        paint.textSize = sp(18f)
+        paint.color = Palette.MUTED
+        canvas.drawFittedText(stats, centre, y, paint, maxWidth)
+        y += sp(18f) + dp(8f)
+        paint.textSize = sp(16f)
+        paint.color = statusColour
+        canvas.drawFittedText(status, centre, y, paint, maxWidth)
+    }
+
+    /** Spreads [buttons] in a centred row between [left] and [right], starting at [top]. */
+    protected fun layoutButtonRow(
+        buttons: List<PillButton>, left: Float, right: Float, top: Float, height: Float,
+        maxWidth: Float = dp(170f),
+    ) {
+        val margin = dp(16f)
+        val gap = dp(10f)
+        val count = buttons.size
+        val width = minOf(maxWidth, (right - left - 2 * margin - gap * (count - 1)) / count)
+        var x = (left + right) / 2f - (width * count + gap * (count - 1)) / 2f
+        for (button in buttons) {
+            button.rect.set(x, top, x + width, top + height)
+            x += width + gap
+        }
+    }
 }
 
 /** Lets the game draw behind the system bars on every Android version (35 and up do this already). */
