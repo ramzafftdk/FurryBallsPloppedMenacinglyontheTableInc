@@ -1,0 +1,96 @@
+# Builds the Computer Basics Windows installer whenever SeniorComputerBasics changes:
+# runs the tests, builds the program and installer, installs it, checks the installed
+# program starts and draws every screen, then publishes the installer as a release.
+name: Computer Basics for Windows
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "SeniorComputerBasics/**"
+      - ".github/workflows/computer-basics-windows.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write # to publish the installer on the Releases page
+
+concurrency:
+  group: computer-basics-windows
+  cancel-in-progress: false
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: SeniorComputerBasics
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install Python packages
+        run: python -m pip install -e . pytest pyinstaller
+
+      - name: Run the tests
+        run: python -m pytest -q
+
+      - name: Install Inno Setup
+        run: choco install innosetup -y --no-progress
+
+      - name: Build the program and the installer
+        run: ./packaging/build-windows.ps1
+
+      - name: Install it and check the installed program starts
+        run: |
+          $setup = Get-ChildItem installer\ComputerBasics-Setup-*.exe | Select-Object -First 1
+          Start-Process $setup.FullName -ArgumentList "/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART" -Wait
+          $exe = Join-Path $env:LOCALAPPDATA "Programs\Computer Basics\ComputerBasics.exe"
+          if (-not (Test-Path $exe)) { throw "The installer did not put the program at $exe" }
+          $env:QT_QPA_PLATFORM = "offscreen"
+          $env:QT_QPA_FONTDIR = "C:\Windows\Fonts"
+          $env:COMPUTER_BASICS_NO_SPEECH = "1"
+          $env:COMPUTER_BASICS_DATA = Join-Path $env:RUNNER_TEMP "cb-data"
+          $env:COMPUTER_BASICS_USERDIRS = Join-Path $env:RUNNER_TEMP "cb-user"
+          $screens = Join-Path $env:RUNNER_TEMP "screens"
+          $p = Start-Process $exe -ArgumentList "--screenshots", $screens -PassThru
+          $null = $p.Handle
+          if (-not $p.WaitForExit(180000)) {
+            Stop-Process $p -Force
+            throw "The installed program did not finish drawing its screens (it may be showing an error)"
+          }
+          if ($p.ExitCode -ne 0) { throw "The installed program stopped with exit code $($p.ExitCode)" }
+          $count = @(Get-ChildItem $screens -Filter *.png).Count
+          if ($count -lt 5) { throw "The installed program drew only $count screens" }
+          "The installed program drew $count screens"
+
+      - name: Keep the installer
+        uses: actions/upload-artifact@v7
+        with:
+          name: ComputerBasics-Setup
+          path: SeniorComputerBasics/installer/*.exe
+
+      - name: Keep the screens the installed program drew
+        uses: actions/upload-artifact@v7
+        with:
+          name: installed-program-screens
+          path: ${{ runner.temp }}/screens
+
+      - name: Publish the installer on the Releases page
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $setup = Get-ChildItem installer\ComputerBasics-Setup-*.exe | Select-Object -First 1
+          $version = python -c "import tomllib; print(tomllib.load(open('pyproject.toml', 'rb'))['project']['version'])"
+          $tag = "computer-basics-v$version"
+          gh release view $tag *> $null
+          if ($LASTEXITCODE -eq 0) {
+            gh release upload $tag $setup.FullName --clobber
+          } else {
+            gh release create $tag $setup.FullName --title "Computer Basics $version" --notes-file packaging\release-notes.md --target $env:GITHUB_SHA
+          }
