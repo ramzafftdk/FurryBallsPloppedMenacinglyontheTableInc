@@ -1,0 +1,2539 @@
+[
+ {
+  "id": "1.1",
+  "part": 1,
+  "part_title": "First steps",
+  "title": "Welcome: how this app works",
+  "tags": [
+   "Start here",
+   "Picture",
+   "3 min"
+  ],
+  "minutes": 3,
+  "steps": [
+   {
+    "raw": "\"This app teaches you to use your computer, one small step at a time.\"",
+    "text": "This app teaches you to use your computer, one small step at a time."
+   },
+   {
+    "raw": "\"I read every screen out loud. Press the speaker button to hear it again.\"",
+    "text": "I read every screen out loud. Press the speaker button to hear it again."
+   },
+   {
+    "raw": "Point to Back and Next: \"They are always in the same place.\"",
+    "text": "They are always in the same place."
+   },
+   {
+    "raw": "\"You can't break the computer by clicking. There is always a way back.\"",
+    "text": "You can't break the computer by clicking. There is always a way back."
+   },
+   {
+    "raw": "\"Stop whenever you like. Next time, the app opens right where you left off.\"",
+    "text": "Stop whenever you like. Next time, the app opens right where you left off."
+   },
+   {
+    "raw": "&#91;Helper]'s photo and name: \"[Helper] set this up for you and is happy to help.\"",
+    "text": "[Helper] set this up for you and is happy to help."
+   }
+  ],
+  "try_it": "",
+  "try_it_condition": "",
+  "check": {
+   "question": "Can clicking break your computer?",
+   "answer": "No."
+  },
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "1.2",
+  "part": 1,
+  "part_title": "First steps",
+  "title": "Your safety rule: STOP",
+  "tags": [
+   "Start here",
+   "Required",
+   "Practice area",
+   "Rule",
+   "6 min"
+  ],
+  "minutes": 6,
+  "steps": [
+   {
+    "raw": "\"Sometimes a warning, an email or a phone call tries to scare you or rush you.\"",
+    "text": "Sometimes a warning, an email or a phone call tries to scare you or rush you."
+   },
+   {
+    "raw": "\"Scammers want you to act fast and keep it secret. That is how they win.\"",
+    "text": "Scammers want you to act fast and keep it secret. That is how they win."
+   },
+   {
+    "raw": "\"Your safety rule is STOP: Stop, Tell [Helper], Only after [Helper] checks, Patience. Each letter is one step.\"",
+    "text": "Your safety rule is STOP: Stop, Tell [Helper], Only after [Helper] checks, Patience. Each letter is one step."
+   },
+   {
+    "raw": "\"S is for Stop. Don't click, call back or reply.\"",
+    "text": "S is for Stop. Don't click, call back or reply."
+   },
+   {
+    "raw": "\"T is for Tell [Helper], on the number you already have, never one from the message.\"",
+    "text": "T is for Tell [Helper], on the number you already have, never one from the message."
+   },
+   {
+    "raw": "\"O is for Only after [Helper] checks do you log in, pay, or send mail or email.\"",
+    "text": "O is for Only after [Helper] checks do you log in, pay, or send mail or email."
+   },
+   {
+    "raw": "\"P is for Patience. Nothing real is too urgent. Real problems can wait a day.\"",
+    "text": "P is for Patience. Nothing real is too urgent. Real problems can wait a day."
+   },
+   {
+    "raw": "\"If anyone tells you not to tell your family, it is a scam. Every time.\"",
+    "text": "If anyone tells you not to tell your family, it is a scam. Every time."
+   }
+  ],
+  "try_it": "Three short scenes: a red warning with a phone number, an email saying \"your account is locked\", and a caller saying \"Grandma, I'm in trouble, don't tell Mom.\" Each time, press Stop, then tell [Helper].",
+  "try_it_condition": "",
+  "check": {
+   "question": "A message says: act now or lose your money. What do you do?",
+   "answer": "Stop, then tell [Helper]."
+  },
+  "rule": "",
+  "note": "The STOP card is shown spelled out wherever it appears. The helper prints it for the edge of the screen during setup.",
+  "win": ""
+ },
+ {
+  "id": "1.3",
+  "part": 1,
+  "part_title": "First steps",
+  "title": "Pointing and clicking",
+  "tags": [
+   "Start here",
+   "Practice area",
+   "5 min"
+  ],
+  "minutes": 5,
+  "steps": [
+   {
+    "raw": "Picture of the mouse or touchpad: \"This moves the arrow on the screen.\"",
+    "text": "This moves the arrow on the screen."
+   },
+   {
+    "raw": "\"Rest your hand on the mouse and slide it gently. Watch the arrow move.\" Touchpad: slide one finger.",
+    "text": "Rest your hand on the mouse and slide it gently. Watch the arrow move. Touchpad: slide one finger."
+   },
+   {
+    "raw": "\"To click, press the left button once and let go.\" Touchpad: tap once.",
+    "text": "To click, press the left button once and let go. Touchpad: tap once."
+   },
+   {
+    "raw": "\"Keep the mouse still while you click.\"",
+    "text": "Keep the mouse still while you click."
+   }
+  ],
+  "try_it": "Balloons float slowly across the screen; click each one. No time limit, and the balloons stay large if clicks miss.",
+  "try_it_condition": "",
+  "check": {
+   "question": "Which button do you press to click?",
+   "answer": "The left one."
+  },
+  "rule": "",
+  "note": "Mouse or touchpad wording comes from helper setup. If the arrow is hard to see, the lesson links to 2.4.",
+  "win": ""
+ },
+ {
+  "id": "1.4",
+  "part": 1,
+  "part_title": "First steps",
+  "title": "Double-click, right-click, scroll and drag",
+  "tags": [
+   "Start here",
+   "Practice area",
+   "6 min"
+  ],
+  "minutes": 6,
+  "steps": [
+   {
+    "raw": "Double-click: \"Two quick clicks. This opens things in folders and on the desktop.\"",
+    "text": "Double-click: Two quick clicks. This opens things in folders and on the desktop."
+   },
+   {
+    "raw": "Easier way: \"Click once, then press Enter. That opens things too.\"",
+    "text": "Easier way: Click once, then press Enter. That opens things too."
+   },
+   {
+    "raw": "Right-click: \"Press the right button once. A small menu appears. Press Esc to close it.\"",
+    "text": "Right-click: Press the right button once. A small menu appears. Press Esc to close it."
+   },
+   {
+    "raw": "Scroll: \"Roll the wheel to move a page up and down.\" Touchpad: slide two fingers.",
+    "text": "Scroll: Roll the wheel to move a page up and down. Touchpad: slide two fingers."
+   },
+   {
+    "raw": "Drag: \"Press and hold the left button, move, then let go.\"",
+    "text": "Drag: Press and hold the left button, move, then let go."
+   }
+  ],
+  "try_it": "Open a gift box by double-clicking, right-click a photo to see its menu, scroll down a page to find a cat at the bottom, then drag three photos into an album.",
+  "try_it_condition": "",
+  "check": {
+   "question": "How do you open a folder?",
+   "answer": "Double-click it, or click once and press Enter."
+  },
+  "rule": "",
+  "note": "If double-clicking is hard, [Helper] can slow it down in Windows mouse settings (Additional mouse settings → Double-click speed).",
+  "win": ""
+ },
+ {
+  "id": "1.5",
+  "part": 1,
+  "part_title": "First steps",
+  "title": "Keyboard essentials",
+  "tags": [
+   "Start here",
+   "Practice area",
+   "6 min",
+   "Keyboard layout"
+  ],
+  "minutes": 6,
+  "steps": [
+   {
+    "raw": "Letters and the Space bar.",
+    "text": "Letters and the Space bar."
+   },
+   {
+    "raw": "Shift: \"Hold it for one capital letter.\" Caps Lock: \"Everything in capitals until you press it again. A light shows when it is on.\"",
+    "text": "Shift: Hold it for one capital letter. Caps Lock: Everything in capitals until you press it again. A light shows when it is on."
+   },
+   {
+    "raw": "Backspace erases to the left; Delete erases to the right.",
+    "text": "Backspace erases to the left; Delete erases to the right."
+   },
+   {
+    "raw": "Enter: \"Like saying OK. It finishes or sends.\"",
+    "text": "Enter: Like saying OK. It finishes or sends."
+   },
+   {
+    "raw": "The @ key, shown for the keyboard this computer uses.",
+    "text": "The @ key, shown for the keyboard this computer uses."
+   },
+   {
+    "raw": "Ctrl+Z: \"Made a mistake? Hold Ctrl and press Z to undo it.\"",
+    "text": "Ctrl+Z: Made a mistake? Hold Ctrl and press Z to undo it."
+   },
+   {
+    "raw": "The Windows key: \"It opens the Start menu. You'll use it next.\"",
+    "text": "The Windows key: It opens the Start menu. You'll use it next."
+   }
+  ],
+  "try_it": "Type your first name, fix a planted typo with Backspace, type rose@example.com, then delete a word and bring it back with Ctrl+Z.",
+  "try_it_condition": "",
+  "check": {
+   "question": "Everything you type is in CAPITALS. Which key fixes it?",
+   "answer": "Caps Lock."
+  },
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "1.6",
+  "part": 1,
+  "part_title": "First steps",
+  "title": "Turning on and signing in",
+  "tags": [
+   "Start here",
+   "Picture, optional Real",
+   "Rule",
+   "4 min"
+  ],
+  "minutes": 4,
+  "steps": [
+   {
+    "raw": "Picture of the power button on a laptop and on a desktop: \"Press it once and let go.\"",
+    "text": "Press it once and let go."
+   },
+   {
+    "raw": "\"The screen shows a picture and the time. This is the lock screen.\"",
+    "text": "The screen shows a picture and the time. This is the lock screen."
+   },
+   {
+    "raw": "\"Click, or press any key, to see where you sign in.\"",
+    "text": "Click, or press any key, to see where you sign in."
+   },
+   {
+    "raw": "\"Type your PIN or password and press Enter. A PIN is a short number code for this computer only.\"",
+    "text": "Type your PIN or password and press Enter. A PIN is a short number code for this computer only."
+   },
+   {
+    "raw": "\"If it says wrong, check the Caps Lock light. On a keyboard with a number pad, check Num Lock is on.\"",
+    "text": "If it says wrong, check the Caps Lock light. On a keyboard with a number pad, check Num Lock is on."
+   },
+   {
+    "raw": "\"Your PIN is like your house key. Never tell it to anyone who calls or emails you.\"",
+    "text": "Your PIN is like your house key. Never tell it to anyone who calls or emails you."
+   }
+  ],
+  "try_it": "Press Windows+L to lock the computer, then sign back in.",
+  "try_it_condition": "only if the helper allows it in setup",
+  "check": {
+   "question": "Your PIN doesn't work. What do you check first?",
+   "answer": "The Caps Lock and Num Lock lights."
+  },
+  "rule": "Someone asks for your PIN or password? Stop. Call [Helper].",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "1.7",
+  "part": 1,
+  "part_title": "First steps",
+  "title": "Shutting down, restarting and sleep",
+  "tags": [
+   "Start here",
+   "Real",
+   "5 min",
+   "Win 10/11",
+   "Laptop step"
+  ],
+  "minutes": 5,
+  "steps": [
+   {
+    "raw": "\"Click Start, then the power symbol. You'll see three choices.\"",
+    "text": "Click Start, then the power symbol. You'll see three choices."
+   },
+   {
+    "raw": "Shut down: \"Turns everything off. Use it at night or when you go away.\"",
+    "text": "Shut down: Turns everything off. Use it at night or when you go away."
+   },
+   {
+    "raw": "Restart: \"Off and on again. Restarting fixes most problems, so try it first.\"",
+    "text": "Restart: Off and on again. Restarting fixes most problems, so try it first."
+   },
+   {
+    "raw": "Sleep: \"A nap. Press a key or the power button to wake it.\" Laptops: \"Closing the lid usually puts it to sleep.\"",
+    "text": "Sleep: A nap. Press a key or the power button to wake it. Laptops: Closing the lid usually puts it to sleep."
+   },
+   {
+    "raw": "\"If it says Working on updates, leave it alone. It can take a while, and that is normal.\"",
+    "text": "If it says Working on updates, leave it alone. It can take a while, and that is normal."
+   },
+   {
+    "raw": "Last resort: \"If the computer is completely frozen, hold the power button for about 10 seconds until the screen goes dark.\"",
+    "text": "Last resort: If the computer is completely frozen, hold the power button for about 10 seconds until the screen goes dark."
+   }
+  ],
+  "try_it": "A real shutdown. \"Turn it back on and open this app. We'll carry on from here.\" The app saves its place first.",
+  "try_it_condition": "",
+  "check": {
+   "question": "Something isn't working right. What do you try first?",
+   "answer": "Restart."
+  },
+  "rule": "",
+  "note": "",
+  "win": "The power symbol is in the lower-left of Start on Windows 10 and the lower-right on Windows 11."
+ },
+ {
+  "id": "1.8",
+  "part": 1,
+  "part_title": "First steps",
+  "title": "Locking, signing out and switching users",
+  "tags": [
+   "Start here",
+   "Real",
+   "4 min",
+   "Win 10/11"
+  ],
+  "minutes": 4,
+  "steps": [
+   {
+    "raw": "\"Stepping away for a moment? Lock the computer: hold the Windows key and press L.\"",
+    "text": "Stepping away for a moment? Lock the computer: hold the Windows key and press L."
+   },
+   {
+    "raw": "\"Locking keeps everything open. Your PIN brings you straight back.\"",
+    "text": "Locking keeps everything open. Your PIN brings you straight back."
+   },
+   {
+    "raw": "\"Signing out closes your apps and goes back to the sign-in screen. Save your work first.\"",
+    "text": "Signing out closes your apps and goes back to the sign-in screen. Save your work first."
+   },
+   {
+    "raw": "\"To sign out, click Start, then your name or picture, then Sign out.\"",
+    "text": "To sign out, click Start, then your name or picture, then Sign out."
+   },
+   {
+    "raw": "\"Ctrl, Alt and Delete together also show Lock, Switch user and Sign out. Press Esc to go back.\"",
+    "text": "Ctrl, Alt and Delete together also show Lock, Switch user and Sign out. Press Esc to go back."
+   },
+   {
+    "raw": "\"If others use this computer, each person signs in to their own account.\"",
+    "text": "If others use this computer, each person signs in to their own account."
+   },
+   {
+    "raw": "\"Back soon? Lock it. Done for the day? Shut down.\"",
+    "text": "Back soon? Lock it. Done for the day? Shut down."
+   }
+  ],
+  "try_it": "Press Windows+L, then sign back in.",
+  "try_it_condition": "only if the helper allows it in setup",
+  "check": {
+   "question": "You're making a cup of tea and coming straight back. What do you do?",
+   "answer": "Lock it with Windows+L."
+  },
+  "rule": "",
+  "note": "",
+  "win": "Your name is at the bottom-left of Start on Windows 11; your picture is on the left edge of Start on Windows 10."
+ },
+ {
+  "id": "2.1",
+  "part": 2,
+  "part_title": "Everyday Windows",
+  "title": "The Start menu: finding your apps",
+  "tags": [
+   "Start here",
+   "Real",
+   "4 min",
+   "Win 10/11"
+  ],
+  "minutes": 4,
+  "steps": [
+   {
+    "raw": "\"This is the Start button, the Windows symbol at the bottom of the screen.\"",
+    "text": "This is the Start button, the Windows symbol at the bottom of the screen."
+   },
+   {
+    "raw": "\"Click it, or press the Windows key. Your apps appear.\"",
+    "text": "Click it, or press the Windows key. Your apps appear."
+   },
+   {
+    "raw": "\"The easiest way to find any app: start typing its name, then press Enter.\"",
+    "text": "The easiest way to find any app: start typing its name, then press Enter."
+   },
+   {
+    "raw": "\"Use an app a lot? Right-click it and choose Pin to taskbar. It will always be at the bottom.\"",
+    "text": "Use an app a lot? Right-click it and choose Pin to taskbar. It will always be at the bottom."
+   },
+   {
+    "raw": "\"To close the Start menu, press Esc.\"",
+    "text": "To close the Start menu, press Esc."
+   }
+  ],
+  "try_it": "Open Calculator by pressing the Windows key and typing \"calc\", then close it with the X.",
+  "try_it_condition": "",
+  "check": {
+   "question": "What is the fastest way to open an app?",
+   "answer": "Press the Windows key and type its name."
+  },
+  "rule": "",
+  "note": "",
+  "win": "Start is at the bottom-left on Windows 10 and bottom-centre on Windows 11. Typing to search works the same on both."
+ },
+ {
+  "id": "2.2",
+  "part": 2,
+  "part_title": "Everyday Windows",
+  "title": "Window buttons: minimize, maximize, close",
+  "tags": [
+   "Start here",
+   "Real",
+   "4 min"
+  ],
+  "minutes": 4,
+  "steps": [
+   {
+    "raw": "\"Every app opens in a window. The top-right corner has three buttons.\"",
+    "text": "Every app opens in a window. The top-right corner has three buttons."
+   },
+   {
+    "raw": "Minimize (–): \"Hides the window in the taskbar. It is not closed. Click its picture at the bottom to bring it back.\"",
+    "text": "Minimize (–): Hides the window in the taskbar. It is not closed. Click its picture at the bottom to bring it back."
+   },
+   {
+    "raw": "Maximize (□): \"Fills the whole screen. Click it again to make it smaller.\"",
+    "text": "Maximize (□): Fills the whole screen. Click it again to make it smaller."
+   },
+   {
+    "raw": "Close (X): \"Closes the app. If you weren't finished, it usually asks whether to save.\"",
+    "text": "Close (X): Closes the app. If you weren't finished, it usually asks whether to save."
+   },
+   {
+    "raw": "\"To move a window, drag the bar along its top.\"",
+    "text": "To move a window, drag the bar along its top."
+   }
+  ],
+  "try_it": "The app opens a separate practice window with real Windows buttons. Minimize it, bring it back from the taskbar, maximize it, then close it.",
+  "try_it_condition": "",
+  "check": {
+   "question": "You minimized a window. Where did it go?",
+   "answer": "Down to the taskbar."
+  },
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "2.3",
+  "part": 2,
+  "part_title": "Everyday Windows",
+  "title": "Switching between windows",
+  "tags": [
+   "Start here",
+   "Real",
+   "4 min"
+  ],
+  "minutes": 4,
+  "steps": [
+   {
+    "raw": "\"The taskbar shows every app you have open.\"",
+    "text": "The taskbar shows every app you have open."
+   },
+   {
+    "raw": "\"Click a picture there to bring that window to the front.\"",
+    "text": "Click a picture there to bring that window to the front."
+   },
+   {
+    "raw": "\"If an app has several windows, small previews appear. Click the one you want.\"",
+    "text": "If an app has several windows, small previews appear. Click the one you want."
+   },
+   {
+    "raw": "Optional: \"Hold Alt and press Tab to step through your windows, then let go.\"",
+    "text": "Optional: Hold Alt and press Tab to step through your windows, then let go."
+   }
+  ],
+  "try_it": "The app opens a red and a blue practice window. Bring each to the front from the taskbar.",
+  "try_it_condition": "",
+  "check": {
+   "question": "How do you get back to a window you can't see?",
+   "answer": "Click its picture on the taskbar."
+  },
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "2.4",
+  "part": 2,
+  "part_title": "Everyday Windows",
+  "title": "Making everything easier to see",
+  "tags": [
+   "Start here",
+   "Real",
+   "6 min",
+   "Win 10/11"
+  ],
+  "minutes": 6,
+  "steps": [
+   {
+    "raw": "\"Let's make the screen fit your eyes.\"",
+    "text": "Let's make the screen fit your eyes."
+   },
+   {
+    "raw": "Text size: a button opens the Windows text size page. \"Move the slider, then press Apply.\"",
+    "text": "Move the slider, then press Apply."
+   },
+   {
+    "raw": "Everything bigger: a button opens Display settings. \"Choose 125% or 150% under Scale.\"",
+    "text": "Choose 125% or 150% under Scale."
+   },
+   {
+    "raw": "Mouse pointer: a button opens the pointer page. \"Pick a bigger or brighter pointer.\"",
+    "text": "Pick a bigger or brighter pointer."
+   },
+   {
+    "raw": "Magnifier: \"Hold the Windows key and press + to zoom in. Windows key and Esc turns it off.\"",
+    "text": "Magnifier: Hold the Windows key and press + to zoom in. Windows key and Esc turns it off."
+   },
+   {
+    "raw": "Brightness: \"Click the icons next to the clock and move the sun slider.\" Desktop monitors: the buttons on the monitor.",
+    "text": "Brightness: Click the icons next to the clock and move the sun slider. Desktop monitors: the buttons on the monitor."
+   },
+   {
+    "raw": "Web pages only: \"Ctrl and + makes it bigger, Ctrl and – smaller, Ctrl and 0 back to normal.\"",
+    "text": "Web pages only: Ctrl and + makes it bigger, Ctrl and – smaller, Ctrl and 0 back to normal."
+   }
+  ],
+  "try_it": "Change the text size with the button and watch this app's words grow. Turn Magnifier on, then off.",
+  "try_it_condition": "",
+  "check": {
+   "question": "Words on a web page are too small. Which keys help?",
+   "answer": "Ctrl and +."
+  },
+  "rule": "",
+  "note": "The buttons open ms-settings:easeofaccess-display, ms-settings:display and ms-settings:easeofaccess-mousepointer. The app shows where things are; the person makes the change.",
+  "win": ""
+ },
+ {
+  "id": "2.5",
+  "part": 2,
+  "part_title": "Everyday Windows",
+  "title": "Sound: volume, mute and headphones",
+  "tags": [
+   "Start here",
+   "Real",
+   "4 min",
+   "Win 10/11"
+  ],
+  "minutes": 4,
+  "steps": [
+   {
+    "raw": "\"The speaker symbol is next to the clock, at the bottom-right.\"",
+    "text": "The speaker symbol is next to the clock, at the bottom-right."
+   },
+   {
+    "raw": "\"Click it. Drag the slider right for louder, left for quieter.\"",
+    "text": "Click it. Drag the slider right for louder, left for quieter."
+   },
+   {
+    "raw": "\"A speaker with an X means the sound is off. Click the speaker by the slider to turn it back on.\"",
+    "text": "A speaker with an X means the sound is off. Click the speaker by the slider to turn it back on."
+   },
+   {
+    "raw": "\"Many keyboards have volume keys with speaker symbols.\"",
+    "text": "Many keyboards have volume keys with speaker symbols."
+   },
+   {
+    "raw": "\"Plug in headphones and the sound usually moves to them. If not, choose them from the list.\"",
+    "text": "Plug in headphones and the sound usually moves to them. If not, choose them from the list."
+   }
+  ],
+  "try_it": "The app plays a gentle tune. Make it louder, mute it, then turn it back on.",
+  "try_it_condition": "",
+  "check": {
+   "question": "There's a speaker with an X by the clock. What does it mean?",
+   "answer": "The sound is off."
+  },
+  "rule": "",
+  "note": "",
+  "win": "Windows 11 lists outputs behind the arrow next to the slider; Windows 10 shows the device name above the slider."
+ },
+ {
+  "id": "2.6",
+  "part": 2,
+  "part_title": "Everyday Windows",
+  "title": "File Explorer: where your things live",
+  "tags": [
+   "Start here",
+   "Real",
+   "6 min",
+   "Win 10/11"
+  ],
+  "minutes": 6,
+  "steps": [
+   {
+    "raw": "\"File Explorer is the yellow folder at the bottom of the screen. Windows key and E opens it too.\"",
+    "text": "File Explorer is the yellow folder at the bottom of the screen. Windows key and E opens it too."
+   },
+   {
+    "raw": "\"Folders are like drawers. Documents holds letters, Pictures holds photos, Downloads holds things from the internet.\"",
+    "text": "Folders are like drawers. Documents holds letters, Pictures holds photos, Downloads holds things from the internet."
+   },
+   {
+    "raw": "\"Click a folder on the left to look inside. Double-click a file to open it.\"",
+    "text": "Click a folder on the left to look inside. Double-click a file to open it."
+   },
+   {
+    "raw": "\"The back arrow at the top-left goes back one folder.\"",
+    "text": "The back arrow at the top-left goes back one folder."
+   },
+   {
+    "raw": "\"Downloaded something and can't find it? Look in Downloads first.\"",
+    "text": "Downloaded something and can't find it? Look in Downloads first."
+   },
+   {
+    "raw": "\"To see photos bigger, choose View, then Large icons.\"",
+    "text": "To see photos bigger, choose View, then Large icons."
+   }
+  ],
+  "try_it": "The app places \"Practice photo - sunflower\" in Pictures. Find it and open it.",
+  "try_it_condition": "",
+  "check": {
+   "question": "You downloaded a recipe. Where do you look?",
+   "answer": "Downloads."
+  },
+  "rule": "",
+  "note": "",
+  "win": "View is a menu at the top on Windows 11 and a ribbon tab on Windows 10. If OneDrive is on, folders show small cloud symbols; that is normal."
+ },
+ {
+  "id": "2.7",
+  "part": 2,
+  "part_title": "Everyday Windows",
+  "title": "Flash drives: open, copy, eject",
+  "tags": [
+   "Start here",
+   "Real",
+   "Rule",
+   "7 min",
+   "Detects flash drive"
+  ],
+  "minutes": 7,
+  "steps": [
+   {
+    "raw": "\"A flash drive holds files you can carry. It fits one way; if it won't go in, turn it over.\"",
+    "text": "A flash drive holds files you can carry. It fits one way; if it won't go in, turn it over."
+   },
+   {
+    "raw": "\"Plug it in now.\" The app answers: \"I see your flash drive!\"",
+    "text": "Plug it in now. The app answers: I see your flash drive!"
+   },
+   {
+    "raw": "\"Open File Explorer and click This PC. Your flash drive is there, called something like USB Drive.\"",
+    "text": "Open File Explorer and click This PC. Your flash drive is there, called something like USB Drive."
+   },
+   {
+    "raw": "\"To copy a photo onto it, drag the photo onto the flash drive. The original stays where it was.\"",
+    "text": "To copy a photo onto it, drag the photo onto the flash drive. The original stays where it was."
+   },
+   {
+    "raw": "\"Wait until the copying box closes.\"",
+    "text": "Wait until the copying box closes."
+   },
+   {
+    "raw": "\"Right-click the flash drive and choose Eject. When Windows says it is safe, pull it out.\"",
+    "text": "Right-click the flash drive and choose Eject. When Windows says it is safe, pull it out."
+   },
+   {
+    "raw": "\"Only use flash drives you know. One you found, or one that came in the mail, can carry a virus.\"",
+    "text": "Only use flash drives you know. One you found, or one that came in the mail, can carry a virus."
+   }
+  ],
+  "try_it": "Copy the sunflower photo onto the flash drive, then eject it. The app confirms when it is removed.",
+  "try_it_condition": "",
+  "check": {
+   "question": "What do you do before pulling out a flash drive?",
+   "answer": "Eject it."
+  },
+  "rule": "A flash drive arrived that you didn't ask for? Don't plug it in. Call [Helper].",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "2.8",
+  "part": 2,
+  "part_title": "Everyday Windows",
+  "title": "Printing",
+  "tags": [
+   "Start here",
+   "Real",
+   "Rule",
+   "6 min",
+   "Shows if a printer is installed"
+  ],
+  "minutes": 6,
+  "steps": [
+   {
+    "raw": "\"Check the printer is on and has paper.\"",
+    "text": "Check the printer is on and has paper."
+   },
+   {
+    "raw": "\"In most apps, hold Ctrl and press P. Or look for Print in the File menu or the … menu.\"",
+    "text": "In most apps, hold Ctrl and press P. Or look for Print in the File menu or the … menu."
+   },
+   {
+    "raw": "\"Check the printer's name and look at the small preview picture.\"",
+    "text": "Check the printer's name and look at the small preview picture."
+   },
+   {
+    "raw": "\"Choose how many copies. To print one page, choose the pages option and type its number.\"",
+    "text": "Choose how many copies. To print one page, choose the pages option and type its number."
+   },
+   {
+    "raw": "\"Press Print.\"",
+    "text": "Press Print."
+   },
+   {
+    "raw": "\"Nothing came out? The lesson 'The printer says offline' can help.\"",
+    "text": "Nothing came out? The lesson 'The printer says offline' can help."
+   },
+   {
+    "raw": "\"Never search the internet for a printer help phone number. Scammers put fake ones there.\"",
+    "text": "Never search the internet for a printer help phone number. Scammers put fake ones there."
+   }
+  ],
+  "try_it": "Print the one-page STOP card to keep beside the computer.",
+  "try_it_condition": "",
+  "check": {
+   "question": "You only want page 2. What do you do?",
+   "answer": "Choose pages and type 2."
+  },
+  "rule": "Printer trouble? Ask [Helper], not a phone number from the internet.",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "2.9",
+  "part": 2,
+  "part_title": "Everyday Windows",
+  "title": "Handy keyboard keys",
+  "tags": [
+   "Start here",
+   "Practice area",
+   "6 min",
+   "Keyboard layout"
+  ],
+  "minutes": 6,
+  "steps": [
+   {
+    "raw": "\"Esc means never mind. It closes menus and cancels.\"",
+    "text": "Esc means never mind. It closes menus and cancels."
+   },
+   {
+    "raw": "\"Tab jumps to the next box in a form. Shift and Tab goes back.\"",
+    "text": "Tab jumps to the next box in a form. Shift and Tab goes back."
+   },
+   {
+    "raw": "\"The arrow keys move the cursor, or move up and down a list or page.\"",
+    "text": "The arrow keys move the cursor, or move up and down a list or page."
+   },
+   {
+    "raw": "\"Page Up and Page Down move a screen at a time. Home and End jump to the start or end.\"",
+    "text": "Page Up and Page Down move a screen at a time. Home and End jump to the start or end."
+   },
+   {
+    "raw": "\"Ctrl and C copies. Ctrl and V pastes. Ctrl and Z undoes.\"",
+    "text": "Ctrl and C copies. Ctrl and V pastes. Ctrl and Z undoes."
+   },
+   {
+    "raw": "\"Ctrl and P prints. Ctrl and S saves.\"",
+    "text": "Ctrl and P prints. Ctrl and S saves."
+   },
+   {
+    "raw": "\"Alt and F4 closes the window you're in. With nothing open, it offers to shut down; press Esc if you don't want that.\"",
+    "text": "Alt and F4 closes the window you're in. With nothing open, it offers to shut down; press Esc if you don't want that."
+   }
+  ],
+  "try_it": "A practice form. Tab between the Name, Town and Favourite colour boxes, copy the name into another box with Ctrl+C and Ctrl+V, undo with Ctrl+Z, and close a practice menu with Esc.",
+  "try_it_condition": "",
+  "check": {
+   "question": "A menu opened by mistake. Which key closes it?",
+   "answer": "Esc."
+  },
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "3.1",
+  "part": 3,
+  "part_title": "Internet and email",
+  "title": "The web browser: address bar and search box",
+  "tags": [
+   "Start here",
+   "Practice area",
+   "Rule",
+   "6 min",
+   "Default browser"
+  ],
+  "minutes": 6,
+  "steps": [
+   {
+    "raw": "\"A web browser is the app that shows websites. Yours is this one.\" Shows the browser's icon.",
+    "text": "A web browser is the app that shows websites. Yours is this one."
+   },
+   {
+    "raw": "\"The long box at the top is the address bar. It shows where you are.\"",
+    "text": "The long box at the top is the address bar. It shows where you are."
+   },
+   {
+    "raw": "\"If you know the address, type it there, like wikipedia.org, and press Enter.\"",
+    "text": "If you know the address, type it there, like wikipedia.org, and press Enter."
+   },
+   {
+    "raw": "\"If you don't know it, type a few words to search, like weather tomorrow.\"",
+    "text": "If you don't know it, type a few words to search, like weather tomorrow."
+   },
+   {
+    "raw": "\"Results marked Sponsored or Ad are paid adverts. Skip them and choose one below.\"",
+    "text": "Results marked Sponsored or Ad are paid adverts. Skip them and choose one below."
+   },
+   {
+    "raw": "\"Scammers buy adverts that look like real companies. For your bank, use the bookmark [Helper] made.\"",
+    "text": "Scammers buy adverts that look like real companies. For your bank, use the bookmark [Helper] made."
+   }
+  ],
+  "try_it": "In the practice browser, search for library opening hours and skip the Sponsored result. Then type an address straight into the address bar.",
+  "try_it_condition": "",
+  "check": {
+   "question": "You searched for your bank and the top result says Sponsored. What do you do?",
+   "answer": "Skip it and use your bookmark."
+  },
+  "rule": "A website says to call a number or download something to fix a problem? Stop. Call [Helper].",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "3.2",
+  "part": 3,
+  "part_title": "Internet and email",
+  "title": "Back, tabs and closing pages",
+  "tags": [
+   "Start here",
+   "Practice area",
+   "5 min"
+  ],
+  "minutes": 5,
+  "steps": [
+   {
+    "raw": "\"The Back arrow at the top-left takes you to the page before.\"",
+    "text": "The Back arrow at the top-left takes you to the page before."
+   },
+   {
+    "raw": "\"Tabs sit along the top like folder tabs. Click one to see that page.\"",
+    "text": "Tabs sit along the top like folder tabs. Click one to see that page."
+   },
+   {
+    "raw": "\"The small X on a tab closes just that page.\"",
+    "text": "The small X on a tab closes just that page."
+   },
+   {
+    "raw": "\"Some links open a new tab. If Back doesn't work, look for another tab at the top.\"",
+    "text": "Some links open a new tab. If Back doesn't work, look for another tab at the top."
+   },
+   {
+    "raw": "\"Click the star in the address bar to save a page you use often.\"",
+    "text": "Click the star in the address bar to save a page you use often."
+   },
+   {
+    "raw": "\"The X at the very top-right closes the whole browser.\"",
+    "text": "The X at the very top-right closes the whole browser."
+   }
+  ],
+  "try_it": "In the practice browser, open a link in a new tab, switch between tabs, close one, then go back.",
+  "try_it_condition": "",
+  "check": {
+   "question": "Back doesn't take you back. What do you look for?",
+   "answer": "Another tab at the top."
+  },
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "3.3",
+  "part": 3,
+  "part_title": "Internet and email",
+  "title": "Logging in safely",
+  "tags": [
+   "Start here",
+   "Practice area",
+   "Rule",
+   "6 min"
+  ],
+  "minutes": 6,
+  "steps": [
+   {
+    "raw": "\"Logging in means typing your email and password to get into your account.\"",
+    "text": "Logging in means typing your email and password to get into your account."
+   },
+   {
+    "raw": "\"Only log in on a site you opened yourself, from a bookmark or by typing the address.\"",
+    "text": "Only log in on a site you opened yourself, from a bookmark or by typing the address."
+   },
+   {
+    "raw": "\"Never log in from a link in an email or text, even if it looks real.\"",
+    "text": "Never log in from a link in an email or text, even if it looks real."
+   },
+   {
+    "raw": "\"Check the address. mybank.example is not mybank-secure-login.example.\"",
+    "text": "Check the address. mybank.example is not mybank-secure-login.example."
+   },
+   {
+    "raw": "\"A padlock does not mean a site is honest. Scam sites have them too.\"",
+    "text": "A padlock does not mean a site is honest. Scam sites have them too."
+   },
+   {
+    "raw": "\"Letting the browser save passwords on your own home computer is fine. It won't fill them in on a fake site.\"",
+    "text": "Letting the browser save passwords on your own home computer is fine. It won't fill them in on a fake site."
+   },
+   {
+    "raw": "\"On a library or shared computer, log out when you finish.\"",
+    "text": "On a library or shared computer, log out when you finish."
+   }
+  ],
+  "try_it": "A practice email says \"Your account will be closed. Log in here.\" The link opens a look-alike login page. Choose Don't log in, use my bookmark or Ask [Helper].",
+  "try_it_condition": "",
+  "check": {
+   "question": "An email says log in now or lose your account. What do you do?",
+   "answer": "Don't use the link. Stop and call [Helper]."
+  },
+  "rule": "The full card.",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "3.4",
+  "part": 3,
+  "part_title": "Internet and email",
+  "title": "Email: reading, replying and attachments",
+  "tags": [
+   "Start here",
+   "Practice area",
+   "Rule",
+   "7 min"
+  ],
+  "minutes": 7,
+  "steps": [
+   {
+    "raw": "\"Your inbox lists emails, newest at the top. Bold ones are unread.\"",
+    "text": "Your inbox lists emails, newest at the top. Bold ones are unread."
+   },
+   {
+    "raw": "\"Click an email to read it.\"",
+    "text": "Click an email to read it."
+   },
+   {
+    "raw": "\"Reply answers the person who wrote. Reply all answers everyone on it, so use it carefully.\"",
+    "text": "Reply answers the person who wrote. Reply all answers everyone on it, so use it carefully."
+   },
+   {
+    "raw": "\"New email starts a fresh one: who it's to, a short subject, your message, then Send.\"",
+    "text": "New email starts a fresh one: who it's to, a short subject, your message, then Send."
+   },
+   {
+    "raw": "\"A paper clip means a file is attached. Open attachments only when you expected them.\"",
+    "text": "A paper clip means a file is attached. Open attachments only when you expected them."
+   },
+   {
+    "raw": "\"Check who it is really from: the email address, not just the name.\"",
+    "text": "Check who it is really from: the email address, not just the name."
+   },
+   {
+    "raw": "\"Not sure an email is real? Don't reply and don't click. Show [Helper].\"",
+    "text": "Not sure an email is real? Don't reply and don't click. Show [Helper]."
+   }
+  ],
+  "try_it": "In the practice inbox, read a message from [Helper], reply \"Thank you!\", open a photo [Helper] said was coming, then write a new email to [Helper].",
+  "try_it_condition": "",
+  "check": {
+   "question": "An email you didn't expect has an attachment. What do you do?",
+   "answer": "Don't open it. Ask [Helper]."
+  },
+  "rule": "The full card.",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "3.5",
+  "part": 3,
+  "part_title": "Internet and email",
+  "title": "Video calls",
+  "tags": [
+   "Start here",
+   "Real camera check",
+   "Rule",
+   "6 min",
+   "Shows if a camera is found"
+  ],
+  "minutes": 6,
+  "steps": [
+   {
+    "raw": "\"A video call lets you see and talk to family through the camera.\"",
+    "text": "A video call lets you see and talk to family through the camera."
+   },
+   {
+    "raw": "\"Use the app [Helper] set up. Someone sends you a link or calls you in that app.\"",
+    "text": "Use the app [Helper] set up. Someone sends you a link or calls you in that app."
+   },
+   {
+    "raw": "\"Before you join, check the camera and microphone buttons. A line through one means it is off.\"",
+    "text": "Before you join, check the camera and microphone buttons. A line through one means it is off."
+   },
+   {
+    "raw": "\"Look at the camera dot, not the screen, so people see your eyes.\"",
+    "text": "Look at the camera dot, not the screen, so people see your eyes."
+   },
+   {
+    "raw": "\"To leave, press the red button.\"",
+    "text": "To leave, press the red button."
+   },
+   {
+    "raw": "\"A stranger wants a video call, or a company asks you to share your screen? Hang up. Call [Helper].\"",
+    "text": "A stranger wants a video call, or a company asks you to share your screen? Hang up. Call [Helper]."
+   }
+  ],
+  "try_it": "The app turns on the camera so the person sees themselves. Nothing is sent anywhere. Find the small light next to the camera.",
+  "try_it_condition": "",
+  "check": {
+   "question": "What does the red button do?",
+   "answer": "Leaves the call."
+  },
+  "rule": "Asked to share your screen? Stop. Call [Helper].",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "4.1",
+  "part": 4,
+  "part_title": "Stay safe",
+  "title": "Fake virus warnings",
+  "tags": [
+   "Start here",
+   "Practice area",
+   "Rule",
+   "7 min"
+  ],
+  "minutes": 7,
+  "steps": [
+   {
+    "raw": "\"Sometimes a web page pretends to be a warning: Your computer has a virus. Call this number now.\"",
+    "text": "Sometimes a web page pretends to be a warning: Your computer has a virus. Call this number now."
+   },
+   {
+    "raw": "\"It may be loud, flash red, fill the whole screen, or use the Microsoft or Windows name.\"",
+    "text": "It may be loud, flash red, fill the whole screen, or use the Microsoft or Windows name."
+   },
+   {
+    "raw": "\"Microsoft never puts a phone number in a warning. A phone number means it is a scam.\"",
+    "text": "Microsoft never puts a phone number in a warning. A phone number means it is a scam."
+   },
+   {
+    "raw": "\"It is only a web page. Your computer is fine.\"",
+    "text": "It is only a web page. Your computer is fine."
+   },
+   {
+    "raw": "\"To close it, hold Alt and press F4. If nothing works, hold the power button until the computer turns off. That is safe.\"",
+    "text": "To close it, hold Alt and press F4. If nothing works, hold the power button until the computer turns off. That is safe."
+   },
+   {
+    "raw": "\"When you open the browser again and it offers to restore pages, say no.\"",
+    "text": "When you open the browser again and it offers to restore pages, say no."
+   },
+   {
+    "raw": "\"Then call [Helper] and say what happened.\"",
+    "text": "Then call [Helper] and say what happened."
+   }
+  ],
+  "try_it": "After a \"This is practice\" screen, a full-screen fake warning appears inside the app with a quiet alarm. Close it with Alt+F4. Pressing \"Call this number\" gently explains why not and starts again.",
+  "try_it_condition": "",
+  "check": {
+   "question": "A warning says call Microsoft at this number. What is it?",
+   "answer": "A scam."
+  },
+  "rule": "",
+  "note": "In practice mode only, the app catches Alt+F4 so it closes the fake warning, not the app.",
+  "win": ""
+ },
+ {
+  "id": "4.2",
+  "part": 4,
+  "part_title": "Stay safe",
+  "title": "Scam emails and texts",
+  "tags": [
+   "Start here",
+   "Practice area",
+   "Rule",
+   "8 min"
+  ],
+  "minutes": 8,
+  "steps": [
+   {
+    "raw": "\"Scam emails and texts pretend to be your bank, a delivery company, a shop or the government.\"",
+    "text": "Scam emails and texts pretend to be your bank, a delivery company, a shop or the government."
+   },
+   {
+    "raw": "\"Warning signs: a rush, a threat, a prize, or a request to log in, pay or confirm your details.\"",
+    "text": "Warning signs: a rush, a threat, a prize, or a request to log in, pay or confirm your details."
+   },
+   {
+    "raw": "\"Look at the sender's address. A strange address is a warning sign.\"",
+    "text": "Look at the sender's address. A strange address is a warning sign."
+   },
+   {
+    "raw": "\"Texts about a missed parcel or an unpaid toll or fine, with a link, are very often scams.\"",
+    "text": "Texts about a missed parcel or an unpaid toll or fine, with a link, are very often scams."
+   },
+   {
+    "raw": "\"Never click the link. If you're worried, open the real website yourself or call the number on your card or bill.\"",
+    "text": "Never click the link. If you're worried, open the real website yourself or call the number on your card or bill."
+   },
+   {
+    "raw": "\"Delete it, or show [Helper].\"",
+    "text": "Delete it, or show [Helper]."
+   }
+  ],
+  "try_it": "A practice inbox with eight emails and texts. Sort each into Safe, Scam or Not sure — ask [Helper], with a short reason shown after each choice.",
+  "try_it_condition": "",
+  "check": {
+   "question": "A text says your parcel is waiting. Pay a small fee at this link.",
+   "answer": "Scam. Don't click."
+  },
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "4.3",
+  "part": 4,
+  "part_title": "Stay safe",
+  "title": "Phone scams and fake family voices",
+  "tags": [
+   "Start here",
+   "Practice area",
+   "Rule",
+   "7 min"
+  ],
+  "minutes": 7,
+  "steps": [
+   {
+    "raw": "\"Scammers phone too. They say they are your bank, the police, the government or tech support.\"",
+    "text": "Scammers phone too. They say they are your bank, the police, the government or tech support."
+   },
+   {
+    "raw": "\"Or a grandchild in trouble: I've been arrested, I need money, don't tell Mom.\"",
+    "text": "Or a grandchild in trouble: I've been arrested, I need money, don't tell Mom."
+   },
+   {
+    "raw": "\"Computers can now copy a voice. A call can sound exactly like family and still be fake.\"",
+    "text": "Computers can now copy a voice. A call can sound exactly like family and still be fake."
+   },
+   {
+    "raw": "\"Caller ID can be faked too. A call showing your bank's name can still be a scammer.\"",
+    "text": "Caller ID can be faked too. A call showing your bank's name can still be a scammer."
+   },
+   {
+    "raw": "\"Hang up, then call back on the number you already have.\"",
+    "text": "Hang up, then call back on the number you already have."
+   },
+   {
+    "raw": "\"Agree on a family code word with [Helper], in person. Real family will know it.\"",
+    "text": "Agree on a family code word with [Helper], in person. Real family will know it."
+   },
+   {
+    "raw": "\"Your bank will never ask for your PIN, a code, or to move money to a safe account.\"",
+    "text": "Your bank will never ask for your PIN, a code, or to move money to a safe account."
+   }
+  ],
+  "try_it": "Listen to a recorded practice call: \"Grandma, it's me…\". Choose between Hang up and call back, Ask for the code word and Send money.",
+  "try_it_condition": "",
+  "check": {
+   "question": "A caller who sounds like family says: don't tell anyone. What do you do?",
+   "answer": "Hang up and call back on the number you already have."
+  },
+  "rule": "",
+  "note": "The code word is never typed into the app.",
+  "win": ""
+ },
+ {
+  "id": "4.4",
+  "part": 4,
+  "part_title": "Stay safe",
+  "title": "Never let anyone into your computer",
+  "tags": [
+   "Start here",
+   "Picture",
+   "Rule",
+   "5 min"
+  ],
+  "minutes": 5,
+  "steps": [
+   {
+    "raw": "\"Some programs let a person control your computer from far away.\"",
+    "text": "Some programs let a person control your computer from far away."
+   },
+   {
+    "raw": "\"Scammers ask you to install one, such as AnyDesk, TeamViewer, Quick Assist or a support tool.\"",
+    "text": "Scammers ask you to install one, such as AnyDesk, TeamViewer, Quick Assist or a support tool."
+   },
+   {
+    "raw": "\"Once they're in, they can see your bank and move your money.\"",
+    "text": "Once they're in, they can see your bank and move your money."
+   },
+   {
+    "raw": "\"Real companies don't phone you to fix your computer. Microsoft never does.\"",
+    "text": "Real companies don't phone you to fix your computer. Microsoft never does."
+   },
+   {
+    "raw": "\"Only [Helper] connects to your computer, and only when you called [Helper] first.\"",
+    "text": "Only [Helper] connects to your computer, and only when you called [Helper] first."
+   },
+   {
+    "raw": "\"If a stranger is already connected, turn the computer off with the power button. Then call [Helper] and your bank.\"",
+    "text": "If a stranger is already connected, turn the computer off with the power button. Then call [Helper] and your bank."
+   }
+  ],
+  "try_it": "Three pictures: a remote-access download page, a request to read out a connection code, and a permission box. For each, press Stop.",
+  "try_it_condition": "",
+  "check": {
+   "question": "A caller asks you to type a code so they can help. What do you do?",
+   "answer": "Hang up. Call [Helper]."
+  },
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "4.5",
+  "part": 4,
+  "part_title": "Stay safe",
+  "title": "Codes, passwords and PINs",
+  "tags": [
+   "Start here",
+   "Practice area",
+   "Rule",
+   "7 min"
+  ],
+  "minutes": 7,
+  "steps": [
+   {
+    "raw": "\"A password is a key. Use a different one for each important account.\"",
+    "text": "A password is a key. Use a different one for each important account."
+   },
+   {
+    "raw": "\"A good password is three or four unrelated words you can remember, joined together.\"",
+    "text": "A good password is three or four unrelated words you can remember, joined together."
+   },
+   {
+    "raw": "\"Writing passwords in a notebook kept privately at home is fine. Don't keep it in your wallet.\"",
+    "text": "Writing passwords in a notebook kept privately at home is fine. Don't keep it in your wallet."
+   },
+   {
+    "raw": "\"Sometimes a website texts you a code to prove it's you. That code is for typing in, never for saying.\"",
+    "text": "Sometimes a website texts you a code to prove it's you. That code is for typing in, never for saying."
+   },
+   {
+    "raw": "\"No real company, bank or family member will ask you to read a code to them. Anyone who asks is a scammer.\"",
+    "text": "No real company, bank or family member will ask you to read a code to them. Anyone who asks is a scammer."
+   }
+  ],
+  "try_it": "Build a practice password from word tiles; it is never saved. Then a practice text arrives with a code, followed by a \"bank\" call asking for it. Choose Hang up.",
+  "try_it_condition": "",
+  "check": {
+   "question": "Someone calls asking for the code that was just texted to you.",
+   "answer": "Never share it. Hang up."
+  },
+  "rule": "",
+  "note": "The app never asks for or stores a real password.",
+  "win": ""
+ },
+ {
+  "id": "4.6",
+  "part": 4,
+  "part_title": "Stay safe",
+  "title": "Gift cards, wire transfers, crypto machines and cash by mail",
+  "tags": [
+   "Start here",
+   "Picture",
+   "Rule",
+   "6 min"
+  ],
+  "minutes": 6,
+  "steps": [
+   {
+    "raw": "\"Some payments can't be taken back. Scammers love them.\"",
+    "text": "Some payments can't be taken back. Scammers love them."
+   },
+   {
+    "raw": "\"Gift cards are for gifts. Anyone who asks you to pay with gift cards is a scammer, every time.\"",
+    "text": "Gift cards are for gifts. Anyone who asks you to pay with gift cards is a scammer, every time."
+   },
+   {
+    "raw": "\"The same goes for wire transfers, cryptocurrency or Bitcoin machines, and payment apps to strangers.\"",
+    "text": "The same goes for wire transfers, cryptocurrency or Bitcoin machines, and payment apps to strangers."
+   },
+   {
+    "raw": "\"No real business or government asks you to mail cash or hand it to a courier.\"",
+    "text": "No real business or government asks you to mail cash or hand it to a courier."
+   },
+   {
+    "raw": "\"If they want to stay on the phone while you go to the shop, that is a huge warning sign.\"",
+    "text": "If they want to stay on the phone while you go to the shop, that is a huge warning sign."
+   },
+   {
+    "raw": "\"If a cashier or bank teller asks what the money is for, tell them the truth. They are trying to help.\"",
+    "text": "If a cashier or bank teller asks what the money is for, tell them the truth. They are trying to help."
+   }
+  ],
+  "try_it": "Six payment requests in pictures. Sort each into Scam, OK or Ask [Helper].",
+  "try_it_condition": "",
+  "check": {
+   "question": "A caller says pay your bill with gift cards. What is it?",
+   "answer": "Always a scam."
+  },
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "4.7",
+  "part": 4,
+  "part_title": "Stay safe",
+  "title": "Real and fake updates and warnings",
+  "tags": [
+   "Start here",
+   "Picture",
+   "Rule",
+   "6 min",
+   "Win 10/11"
+  ],
+  "minutes": 6,
+  "steps": [
+   {
+    "raw": "\"Windows updates itself. Real updates come from Settings, never from a web page or email.\"",
+    "text": "Windows updates itself. Real updates come from Settings, never from a web page or email."
+   },
+   {
+    "raw": "Pictures of the real thing: the Windows Update page in Settings, and \"Working on updates\" during a restart.",
+    "text": "Working on updates"
+   },
+   {
+    "raw": "\"Fake: a web page saying Windows or your browser is out of date and to download something.\"",
+    "text": "Fake: a web page saying Windows or your browser is out of date and to download something."
+   },
+   {
+    "raw": "\"Real protection lives in Windows Security, the shield symbol. Green ticks mean all is well.\"",
+    "text": "Real protection lives in Windows Security, the shield symbol. Green ticks mean all is well."
+   },
+   {
+    "raw": "\"You don't need to buy antivirus from a pop-up. Windows already includes protection.\"",
+    "text": "You don't need to buy antivirus from a pop-up. Windows already includes protection."
+   },
+   {
+    "raw": "\"Unsure if something is real? Close it, then open Settings yourself to check.\"",
+    "text": "Unsure if something is real? Close it, then open Settings yourself to check."
+   }
+  ],
+  "try_it": "Pairs of pictures, one real and one fake update screen. Pick the real one.",
+  "try_it_condition": "",
+  "check": {
+   "question": "A website says Update now, download here.",
+   "answer": "Fake. Close it."
+  },
+  "rule": "",
+  "note": "",
+  "win": "On Windows 10, add a helper note: support ended on October 14, 2025, and the one-year consumer extended updates ended on October 13, 2026, so [Helper] should look at upgrading."
+ },
+ {
+  "id": "4.8",
+  "part": 4,
+  "part_title": "Stay safe",
+  "title": "Shopping safely and fake websites",
+  "tags": [
+   "Start here",
+   "Practice area",
+   "Rule",
+   "6 min"
+  ],
+  "minutes": 6,
+  "steps": [
+   {
+    "raw": "\"Shop at stores you know. Type their address or use a bookmark.\"",
+    "text": "Shop at stores you know. Type their address or use a bookmark."
+   },
+   {
+    "raw": "\"A price far too good to be true, like a new TV for a tenth of the usual price, is a warning sign.\"",
+    "text": "A price far too good to be true, like a new TV for a tenth of the usual price, is a warning sign."
+   },
+   {
+    "raw": "\"Check the address carefully. A real shop's name with extra words or odd spellings is a fake.\"",
+    "text": "Check the address carefully. A real shop's name with extra words or odd spellings is a fake."
+   },
+   {
+    "raw": "\"Pay by credit card online. It is easier to get money back than with a bank transfer.\"",
+    "text": "Pay by credit card online. It is easier to get money back than with a bank transfer."
+   },
+   {
+    "raw": "\"A pop-up saying you won a prize or a free gift card is a trick.\"",
+    "text": "A pop-up saying you won a prize or a free gift card is a trick."
+   }
+  ],
+  "try_it": "The practice browser shows three shops. Find the fake one: a look-alike address, a too-good price, and bank transfer as the only way to pay.",
+  "try_it_condition": "",
+  "check": {
+   "question": "A site sells a new laptop for a tenth of the price and only takes bank transfers.",
+   "answer": "Scam."
+  },
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "4.9",
+  "part": 4,
+  "part_title": "Stay safe",
+  "title": "Online friends who ask for money",
+  "tags": [
+   "Start here",
+   "Picture",
+   "Rule",
+   "5 min"
+  ],
+  "minutes": 5,
+  "steps": [
+   {
+    "raw": "\"Some scammers make friends online over weeks or months, on social media, email or dating sites.\"",
+    "text": "Some scammers make friends online over weeks or months, on social media, email or dating sites."
+   },
+   {
+    "raw": "\"They often say they work overseas, on an oil rig or in the military.\"",
+    "text": "They often say they work overseas, on an oil rig or in the military."
+   },
+   {
+    "raw": "\"They never manage a video call, and always have a reason not to meet.\"",
+    "text": "They never manage a video call, and always have a reason not to meet."
+   },
+   {
+    "raw": "\"Then comes an emergency: a hospital bill, a plane ticket, or an investment you can't miss.\"",
+    "text": "Then comes an emergency: a hospital bill, a plane ticket, or an investment you can't miss."
+   },
+   {
+    "raw": "\"Someone you've never met in person asks for money or crypto? It is a scam. Stop and tell [Helper].\"",
+    "text": "Someone you've never met in person asks for money or crypto? It is a scam. Stop and tell [Helper]."
+   },
+   {
+    "raw": "\"You won't be in trouble. These scammers fool smart, careful people.\"",
+    "text": "You won't be in trouble. These scammers fool smart, careful people."
+   }
+  ],
+  "try_it": "A short chat story. Press Stop at the moment it turns into a scam.",
+  "try_it_condition": "",
+  "check": {
+   "question": "An online friend you've never met needs money for a plane ticket.",
+   "answer": "Scam. Tell [Helper]."
+  },
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "4.10",
+  "part": 4,
+  "part_title": "Stay safe",
+  "title": "\"I think I got scammed\": what to do now",
+  "tags": [
+   "Start here",
+   "Picture",
+   "Rule",
+   "5 min",
+   "Also inside \"Something looks wrong\""
+  ],
+  "minutes": 5,
+  "steps": [
+   {
+    "raw": "\"This happens to millions of careful people. You did nothing shameful, and acting fast helps.\"",
+    "text": "This happens to millions of careful people. You did nothing shameful, and acting fast helps."
+   },
+   {
+    "raw": "\"Stop paying and stop talking to them. Hang up or close it.\"",
+    "text": "Stop paying and stop talking to them. Hang up or close it."
+   },
+   {
+    "raw": "\"Call your bank on the number on your card. Say what happened.\"",
+    "text": "Call your bank on the number on your card. Say what happened."
+   },
+   {
+    "raw": "\"Call [Helper].\"",
+    "text": "Call [Helper]."
+   },
+   {
+    "raw": "\"With [Helper], change the password for any account you typed into a strange site.\"",
+    "text": "With [Helper], change the password for any account you typed into a strange site."
+   },
+   {
+    "raw": "\"If someone connected to your computer, keep it off until [Helper] checks it.\"",
+    "text": "If someone connected to your computer, keep it off until [Helper] checks it."
+   },
+   {
+    "raw": "\"Report it to the fraud line shown here.\" The contact comes from the country picked in helper setup.",
+    "text": "Report it to the fraud line shown here."
+   },
+   {
+    "raw": "\"Someone offers to get your money back for a fee? That is a second scam.\"",
+    "text": "Someone offers to get your money back for a fee? That is a second scam."
+   }
+  ],
+  "try_it": "The steps become a checklist with big ticks, saved on this computer.",
+  "try_it_condition": "",
+  "check": {
+   "question": "Someone calls offering to recover your lost money for a fee.",
+   "answer": "A scam."
+  },
+  "rule": "",
+  "note": "Keep reporting contacts in a per-country table, for example ReportFraud.ftc.gov in the US.",
+  "win": ""
+ },
+ {
+  "id": "5.1",
+  "part": 5,
+  "part_title": "When you need it",
+  "title": "Two windows side by side",
+  "tags": [
+   "When needed",
+   "Real",
+   "4 min",
+   "Win 10/11"
+  ],
+  "minutes": 4,
+  "steps": [
+   {
+    "raw": "\"Drag a window by its top bar to the left edge of the screen. When an outline appears, let go.\"",
+    "text": "Drag a window by its top bar to the left edge of the screen. When an outline appears, let go."
+   },
+   {
+    "raw": "\"Windows offers your other windows for the right side. Click one.\"",
+    "text": "Windows offers your other windows for the right side. Click one."
+   },
+   {
+    "raw": "\"Holding the Windows key and pressing the left or right arrow does the same.\"",
+    "text": "Holding the Windows key and pressing the left or right arrow does the same."
+   }
+  ],
+  "try_it": "Put the two practice windows side by side.",
+  "try_it_condition": "",
+  "check": {
+   "question": "How do you put two windows side by side?",
+   "answer": "Drag one to the edge of the screen."
+  },
+  "rule": "",
+  "note": "",
+  "win": "Windows 11 also shows layouts when you rest the pointer on the maximize button."
+ },
+ {
+  "id": "5.2",
+  "part": 5,
+  "part_title": "When you need it",
+  "title": "A program stopped responding",
+  "tags": [
+   "When needed",
+   "Real",
+   "4 min",
+   "Win 10/11"
+  ],
+  "minutes": 4,
+  "steps": [
+   {
+    "raw": "\"Sometimes an app freezes and says Not Responding at the top.\"",
+    "text": "Sometimes an app freezes and says Not Responding at the top."
+   },
+   {
+    "raw": "\"First, wait a minute. It often comes back.\"",
+    "text": "First, wait a minute. It often comes back."
+   },
+   {
+    "raw": "\"Still stuck? Hold Ctrl and Shift and press Esc. Task Manager opens.\"",
+    "text": "Still stuck? Hold Ctrl and Shift and press Esc. Task Manager opens."
+   },
+   {
+    "raw": "\"Click the frozen app, then End task.\"",
+    "text": "Click the frozen app, then End task."
+   },
+   {
+    "raw": "\"Still stuck? Restart the computer.\"",
+    "text": "Still stuck? Restart the computer."
+   }
+  ],
+  "try_it": "Open Task Manager with Ctrl+Shift+Esc, look at the list, then close it.",
+  "try_it_condition": "",
+  "check": {
+   "question": "An app says Not Responding. What do you do first?",
+   "answer": "Wait a minute."
+  },
+  "rule": "",
+  "note": "",
+  "win": "End task is at the top on Windows 11 and the bottom-right on Windows 10."
+ },
+ {
+  "id": "5.3",
+  "part": 5,
+  "part_title": "When you need it",
+  "title": "Copy, move, rename and new folders",
+  "tags": [
+   "When needed",
+   "Real",
+   "6 min",
+   "Win 10/11"
+  ],
+  "minutes": 6,
+  "steps": [
+   {
+    "raw": "\"Copy makes a second one. Right-click the file and choose Copy. Open the new folder, right-click an empty spot, and choose Paste.\"",
+    "text": "Copy makes a second one. Right-click the file and choose Copy. Open the new folder, right-click an empty spot, and choose Paste."
+   },
+   {
+    "raw": "\"To move it instead, choose Cut, not Copy.\"",
+    "text": "To move it instead, choose Cut, not Copy."
+   },
+   {
+    "raw": "\"To rename, right-click it, choose Rename, type the new name and press Enter.\"",
+    "text": "To rename, right-click it, choose Rename, type the new name and press Enter."
+   },
+   {
+    "raw": "\"To make a folder, right-click an empty spot, choose New, then Folder. Type a name and press Enter.\"",
+    "text": "To make a folder, right-click an empty spot, choose New, then Folder. Type a name and press Enter."
+   },
+   {
+    "raw": "\"Made a mistake? Ctrl+Z undoes it.\"",
+    "text": "Made a mistake? Ctrl+Z undoes it."
+   }
+  ],
+  "try_it": "Make a folder called Garden photos in Pictures, copy the sunflower photo into it, and rename the copy My sunflower.",
+  "try_it_condition": "",
+  "check": {
+   "question": "Which keeps the original where it was, Copy or Cut?",
+   "answer": "Copy."
+  },
+  "rule": "",
+  "note": "",
+  "win": "Windows 11 shows Cut, Copy, Rename and Delete as small symbols in a row at the top or bottom of the right-click menu."
+ },
+ {
+  "id": "5.4",
+  "part": 5,
+  "part_title": "When you need it",
+  "title": "Deleting and the Recycle Bin",
+  "tags": [
+   "When needed",
+   "Real",
+   "4 min"
+  ],
+  "minutes": 4,
+  "steps": [
+   {
+    "raw": "\"To delete a file, click it once and press Delete.\"",
+    "text": "To delete a file, click it once and press Delete."
+   },
+   {
+    "raw": "\"It goes to the Recycle Bin, the wastebasket on the desktop. It isn't gone yet.\"",
+    "text": "It goes to the Recycle Bin, the wastebasket on the desktop. It isn't gone yet."
+   },
+   {
+    "raw": "\"To get it back, open the Recycle Bin, right-click the file and choose Restore.\"",
+    "text": "To get it back, open the Recycle Bin, right-click the file and choose Restore."
+   },
+   {
+    "raw": "\"Emptying the Recycle Bin removes things for good. If you're unsure, ask [Helper] first.\"",
+    "text": "Emptying the Recycle Bin removes things for good. If you're unsure, ask [Helper] first."
+   },
+   {
+    "raw": "\"Files deleted from a flash drive skip the Recycle Bin and are gone straight away.\"",
+    "text": "Files deleted from a flash drive skip the Recycle Bin and are gone straight away."
+   }
+  ],
+  "try_it": "Delete the My sunflower copy, then restore it.",
+  "try_it_condition": "",
+  "check": {
+   "question": "You deleted a photo by mistake. Where is it?",
+   "answer": "In the Recycle Bin."
+  },
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "5.5",
+  "part": 5,
+  "part_title": "When you need it",
+  "title": "Finding a lost file",
+  "tags": [
+   "When needed",
+   "Real",
+   "4 min",
+   "Win 10/11"
+  ],
+  "minutes": 4,
+  "steps": [
+   {
+    "raw": "\"Look in Downloads first, then Documents and Pictures.\"",
+    "text": "Look in Downloads first, then Documents and Pictures."
+   },
+   {
+    "raw": "\"In File Explorer, click the search box at the top-right and type part of the name.\"",
+    "text": "In File Explorer, click the search box at the top-right and type part of the name."
+   },
+   {
+    "raw": "\"Files you used recently are listed on File Explorer's first page.\"",
+    "text": "Files you used recently are listed on File Explorer's first page."
+   },
+   {
+    "raw": "\"In most apps, File then Open shows recent files too.\"",
+    "text": "In most apps, File then Open shows recent files too."
+   }
+  ],
+  "try_it": "Find the My sunflower photo by searching for sunflower.",
+  "try_it_condition": "",
+  "check": {
+   "question": "You can't find something you downloaded. Where do you look first?",
+   "answer": "Downloads."
+  },
+  "rule": "",
+  "note": "",
+  "win": "The first page is called Home on Windows 11 and Quick access on Windows 10."
+ },
+ {
+  "id": "5.6",
+  "part": 5,
+  "part_title": "When you need it",
+  "title": "Photos from your phone",
+  "tags": [
+   "When needed",
+   "Real",
+   "7 min",
+   "Win 10/11"
+  ],
+  "minutes": 7,
+  "steps": [
+   {
+    "raw": "\"Connect the phone to the computer with its charging cable.\"",
+    "text": "Connect the phone to the computer with its charging cable."
+   },
+   {
+    "raw": "\"Unlock the phone. On an iPhone, tap Trust or Allow. On Android, tap the USB message and choose File transfer.\"",
+    "text": "Unlock the phone. On an iPhone, tap Trust or Allow. On Android, tap the USB message and choose File transfer."
+   },
+   {
+    "raw": "\"Open the Photos app on the computer and choose Import.\"",
+    "text": "Open the Photos app on the computer and choose Import."
+   },
+   {
+    "raw": "\"Pick the photos you want, then Import. They go into Pictures.\"",
+    "text": "Pick the photos you want, then Import. They go into Pictures."
+   },
+   {
+    "raw": "\"Wait until it finishes before unplugging the phone.\"",
+    "text": "Wait until it finishes before unplugging the phone."
+   }
+  ],
+  "try_it": "With a phone to hand, import one photo. Without one, follow the pictures.",
+  "try_it_condition": "",
+  "check": {
+   "question": "The computer doesn't see your phone. What do you check?",
+   "answer": "The phone is unlocked and you tapped Trust or File transfer."
+  },
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "5.7",
+  "part": 5,
+  "part_title": "When you need it",
+  "title": "Backing up photos to a flash drive",
+  "tags": [
+   "When needed",
+   "Real",
+   "6 min",
+   "Detects flash drive"
+  ],
+  "minutes": 6,
+  "steps": [
+   {
+    "raw": "\"Photos kept only on this computer are lost if it breaks. A copy on a flash drive keeps them safe.\"",
+    "text": "Photos kept only on this computer are lost if it breaks. A copy on a flash drive keeps them safe."
+   },
+   {
+    "raw": "\"Plug in a flash drive you know.\" The app recognises it and checks there is enough space.",
+    "text": "Plug in a flash drive you know."
+   },
+   {
+    "raw": "\"Open Pictures. Select the folders you want, or press Ctrl+A for everything, then drag them onto the flash drive.\"",
+    "text": "Open Pictures. Select the folders you want, or press Ctrl+A for everything, then drag them onto the flash drive."
+   },
+   {
+    "raw": "\"Wait until the copying finishes. A big collection can take a while.\"",
+    "text": "Wait until the copying finishes. A big collection can take a while."
+   },
+   {
+    "raw": "\"Eject the flash drive and keep it somewhere safe, away from the computer.\"",
+    "text": "Eject the flash drive and keep it somewhere safe, away from the computer."
+   },
+   {
+    "raw": "\"Do it again every few months, or after a trip with lots of photos.\"",
+    "text": "Do it again every few months, or after a trip with lots of photos."
+   }
+  ],
+  "try_it": "Copy Pictures to the flash drive. If it is too small, the app says so before starting.",
+  "try_it_condition": "",
+  "check": {
+   "question": "Why keep the flash drive away from the computer?",
+   "answer": "So one accident can't lose both."
+  },
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "5.8",
+  "part": 5,
+  "part_title": "When you need it",
+  "title": "Opening a zip file",
+  "tags": [
+   "When needed",
+   "Real",
+   "Rule",
+   "3 min"
+  ],
+  "minutes": 3,
+  "steps": [
+   {
+    "raw": "\"A zip file is a bundle of files squeezed into one. Its picture is a folder with a zip.\"",
+    "text": "A zip file is a bundle of files squeezed into one. Its picture is a folder with a zip."
+   },
+   {
+    "raw": "\"Right-click it and choose Extract All, then Extract.\"",
+    "text": "Right-click it and choose Extract All, then Extract."
+   },
+   {
+    "raw": "\"A normal folder appears with the files inside.\"",
+    "text": "A normal folder appears with the files inside."
+   },
+   {
+    "raw": "\"Only open zip files you expected. Scammers hide viruses in them.\"",
+    "text": "Only open zip files you expected. Scammers hide viruses in them."
+   }
+  ],
+  "try_it": "The app puts Practice bundle.zip in Downloads. Extract it.",
+  "try_it_condition": "",
+  "check": {
+   "question": "An email you didn't expect has a zip file attached.",
+   "answer": "Don't open it. Ask [Helper]."
+  },
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "5.9",
+  "part": 5,
+  "part_title": "When you need it",
+  "title": "Connecting a TV or second screen",
+  "tags": [
+   "When needed",
+   "Real",
+   "7 min",
+   "Detects screens"
+  ],
+  "minutes": 7,
+  "steps": [
+   {
+    "raw": "\"Connect an HDMI cable from the computer to the TV or monitor.\"",
+    "text": "Connect an HDMI cable from the computer to the TV or monitor."
+   },
+   {
+    "raw": "\"On the TV remote, press Input or Source and pick the HDMI number your cable is plugged into.\"",
+    "text": "On the TV remote, press Input or Source and pick the HDMI number your cable is plugged into."
+   },
+   {
+    "raw": "\"On the computer, hold the Windows key and press P.\"",
+    "text": "On the computer, hold the Windows key and press P."
+   },
+   {
+    "raw": "\"PC screen only shows just the computer. Duplicate shows the same picture on both. Extend makes one wide desk across both. Second screen only shows just the TV.\"",
+    "text": "PC screen only shows just the computer. Duplicate shows the same picture on both. Extend makes one wide desk across both. Second screen only shows just the TV."
+   },
+   {
+    "raw": "\"To show photos or a video on the TV, Duplicate is easiest.\"",
+    "text": "To show photos or a video on the TV, Duplicate is easiest."
+   },
+   {
+    "raw": "\"The sound may move to the TV. Lesson 2.5 shows how to change it back.\"",
+    "text": "The sound may move to the TV. Lesson 2.5 shows how to change it back."
+   },
+   {
+    "raw": "\"Before unplugging, press Windows+P and choose PC screen only.\"",
+    "text": "Before unplugging, press Windows+P and choose PC screen only."
+   }
+  ],
+  "try_it": "Press Windows+P to see the four choices, then Esc. With a screen connected, try Duplicate, then PC screen only.",
+  "try_it_condition": "",
+  "check": {
+   "question": "The TV says No signal. What do you press?",
+   "answer": "Input or Source on the TV remote."
+  },
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "5.10",
+  "part": 5,
+  "part_title": "When you need it",
+  "title": "Laptop battery and charging",
+  "tags": [
+   "When needed",
+   "Picture",
+   "3 min",
+   "Shows if laptop"
+  ],
+  "minutes": 3,
+  "steps": [
+   {
+    "raw": "\"The battery symbol by the clock shows how full it is. A plug or lightning symbol means it is charging.\"",
+    "text": "The battery symbol by the clock shows how full it is. A plug or lightning symbol means it is charging."
+   },
+   {
+    "raw": "\"Plug it in when Windows warns the battery is low.\"",
+    "text": "Plug it in when Windows warns the battery is low."
+   },
+   {
+    "raw": "\"Leaving it plugged in at home is fine.\"",
+    "text": "Leaving it plugged in at home is fine."
+   },
+   {
+    "raw": "\"Use the charger that came with it, or one [Helper] says is OK.\"",
+    "text": "Use the charger that came with it, or one [Helper] says is OK."
+   },
+   {
+    "raw": "\"Charge it before you take it out of the house.\"",
+    "text": "Charge it before you take it out of the house."
+   }
+  ],
+  "try_it": "",
+  "try_it_condition": "",
+  "check": {
+   "question": "The battery symbol shows a plug. What does that mean?",
+   "answer": "It is charging."
+  },
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "5.11",
+  "part": 5,
+  "part_title": "When you need it",
+  "title": "Wi-Fi and Airplane mode",
+  "tags": [
+   "When needed",
+   "Real",
+   "5 min",
+   "Win 10/11",
+   "Shows if Wi-Fi"
+  ],
+  "minutes": 5,
+  "steps": [
+   {
+    "raw": "\"Wi-Fi connects the computer to the internet without a cable. Its fan-shaped symbol is by the clock.\"",
+    "text": "Wi-Fi connects the computer to the internet without a cable. Its fan-shaped symbol is by the clock."
+   },
+   {
+    "raw": "\"Click it to see networks. Pick yours and type the password, often printed on the router.\"",
+    "text": "Click it to see networks. Pick yours and type the password, often printed on the router."
+   },
+   {
+    "raw": "\"An airplane symbol means Airplane mode is on and the internet is off. Click it to turn it off.\"",
+    "text": "An airplane symbol means Airplane mode is on and the internet is off. Click it to turn it off."
+   },
+   {
+    "raw": "\"A cross or a globe over the Wi-Fi symbol means there is no internet.\"",
+    "text": "A cross or a globe over the Wi-Fi symbol means there is no internet."
+   },
+   {
+    "raw": "\"Free Wi-Fi in cafés is fine for reading news. Do your banking at home.\"",
+    "text": "Free Wi-Fi in cafés is fine for reading news. Do your banking at home."
+   }
+  ],
+  "try_it": "Open the Wi-Fi list, find your network, then close the list.",
+  "try_it_condition": "",
+  "check": {
+   "question": "There's a small airplane by the clock. Why is there no internet?",
+   "answer": "Airplane mode is on."
+  },
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "5.12",
+  "part": 5,
+  "part_title": "When you need it",
+  "title": "Bluetooth headphones and mice",
+  "tags": [
+   "When needed",
+   "Real",
+   "6 min",
+   "Win 10/11",
+   "Shows if Bluetooth"
+  ],
+  "minutes": 6,
+  "steps": [
+   {
+    "raw": "\"Bluetooth connects things without a cable, like headphones or a mouse.\"",
+    "text": "Bluetooth connects things without a cable, like headphones or a mouse."
+   },
+   {
+    "raw": "\"Put the device in pairing mode. Usually you hold its power button until a light flashes.\"",
+    "text": "Put the device in pairing mode. Usually you hold its power button until a light flashes."
+   },
+   {
+    "raw": "\"On the computer, the button here opens Bluetooth settings. Choose Add device, then Bluetooth.\"",
+    "text": "On the computer, the button here opens Bluetooth settings. Choose Add device, then Bluetooth."
+   },
+   {
+    "raw": "\"Click your device's name when it appears.\"",
+    "text": "Click your device's name when it appears."
+   },
+   {
+    "raw": "\"Next time, it connects by itself when switched on.\"",
+    "text": "Next time, it connects by itself when switched on."
+   }
+  ],
+  "try_it": "Pair a real device if there is one; otherwise follow the pictures.",
+  "try_it_condition": "",
+  "check": {
+   "question": "Your headphones don't appear in the list. What do you check?",
+   "answer": "That they are in pairing mode, with the light flashing."
+  },
+  "rule": "",
+  "note": "",
+  "win": "The button opens ms-settings:bluetooth. Windows 10 labels it Add Bluetooth or other device."
+ },
+ {
+  "id": "5.13",
+  "part": 5,
+  "part_title": "When you need it",
+  "title": "Camera and microphone",
+  "tags": [
+   "When needed",
+   "Real",
+   "Rule",
+   "4 min",
+   "Shows if a camera is found"
+  ],
+  "minutes": 4,
+  "steps": [
+   {
+    "raw": "\"The camera is usually a small dot above the screen. A light beside it means it is on.\"",
+    "text": "The camera is usually a small dot above the screen. A light beside it means it is on."
+   },
+   {
+    "raw": "\"A microphone symbol by the clock means an app is listening.\"",
+    "text": "A microphone symbol by the clock means an app is listening."
+   },
+   {
+    "raw": "\"Some laptops have a slider or key that covers the camera.\"",
+    "text": "Some laptops have a slider or key that covers the camera."
+   },
+   {
+    "raw": "\"Only turn the camera on for calls you started or expected.\"",
+    "text": "Only turn the camera on for calls you started or expected."
+   },
+   {
+    "raw": "\"Settings shows which apps may use the camera and microphone.\"",
+    "text": "Settings shows which apps may use the camera and microphone."
+   }
+  ],
+  "try_it": "Turn on the camera preview, find the light, then turn it off.",
+  "try_it_condition": "",
+  "check": {
+   "question": "The camera light is on and you aren't on a call.",
+   "answer": "Close your apps and tell [Helper]."
+  },
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "5.14",
+  "part": 5,
+  "part_title": "When you need it",
+  "title": "Taking a picture of the screen",
+  "tags": [
+   "When needed",
+   "Real",
+   "4 min"
+  ],
+  "minutes": 4,
+  "steps": [
+   {
+    "raw": "\"Want to show [Helper] something on your screen? Take a picture of it.\"",
+    "text": "Want to show [Helper] something on your screen? Take a picture of it."
+   },
+   {
+    "raw": "\"Easiest: take a photo of the screen with your phone. It works even when a scam page fills the screen.\"",
+    "text": "Easiest: take a photo of the screen with your phone. It works even when a scam page fills the screen."
+   },
+   {
+    "raw": "\"Or hold the Windows key and press Print Screen. The screen dims for a moment.\"",
+    "text": "Or hold the Windows key and press Print Screen. The screen dims for a moment."
+   },
+   {
+    "raw": "\"The picture is saved in Pictures, in the Screenshots folder.\"",
+    "text": "The picture is saved in Pictures, in the Screenshots folder."
+   },
+   {
+    "raw": "\"Send it only to [Helper], never to anyone who asked you for it.\"",
+    "text": "Send it only to [Helper], never to anyone who asked you for it."
+   }
+  ],
+  "try_it": "Press Windows+Print Screen, then find the picture in Pictures → Screenshots.",
+  "try_it_condition": "",
+  "check": {
+   "question": "A strange message fills your screen. What's the easiest way to show [Helper]?",
+   "answer": "Take a photo of it with your phone."
+  },
+  "rule": "",
+  "note": "Some laptops need the Fn key held as well.",
+  "win": ""
+ },
+ {
+  "id": "6.1",
+  "part": 6,
+  "part_title": "Oops fixes",
+  "title": "Everything got huge or tiny",
+  "tags": [
+   "Oops",
+   "Real",
+   "1 min"
+  ],
+  "minutes": 1,
+  "steps": [
+   {
+    "raw": "\"On a web page, hold Ctrl and press 0. The page goes back to its normal size.\"",
+    "text": "On a web page, hold Ctrl and press 0. The page goes back to its normal size."
+   },
+   {
+    "raw": "\"This happens when Ctrl is held down while the mouse wheel turns.\"",
+    "text": "This happens when Ctrl is held down while the mouse wheel turns."
+   },
+   {
+    "raw": "\"Is everything on the screen huge? Magnifier may be on. Windows key and Esc turns it off.\"",
+    "text": "Is everything on the screen huge? Magnifier may be on. Windows key and Esc turns it off."
+   },
+   {
+    "raw": "\"Still wrong? Lesson 2.4 resets the text size.\"",
+    "text": "Still wrong? Lesson 2.4 resets the text size."
+   }
+  ],
+  "try_it": "",
+  "try_it_condition": "",
+  "check": null,
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "6.2",
+  "part": 6,
+  "part_title": "Oops fixes",
+  "title": "The keyboard types the wrong letters",
+  "tags": [
+   "Oops",
+   "Real",
+   "2 min",
+   "Keyboard layouts"
+  ],
+  "minutes": 2,
+  "steps": [
+   {
+    "raw": "\"Everything in capitals? Press Caps Lock once.\"",
+    "text": "Everything in capitals? Press Caps Lock once."
+   },
+   {
+    "raw": "\"The number keys on the right don't work? Press Num Lock once.\"",
+    "text": "The number keys on the right don't work? Press Num Lock once."
+   },
+   {
+    "raw": "\"Letters come out wrong, like Z instead of Y? The keyboard language changed. Hold the Windows key, press Space, and pick yours.\" Shown only when 2+ layouts are installed.",
+    "text": "Letters come out wrong, like Z instead of Y? The keyboard language changed. Hold the Windows key, press Space, and pick yours."
+   }
+  ],
+  "try_it": "",
+  "try_it_condition": "",
+  "check": null,
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "6.3",
+  "part": 6,
+  "part_title": "Oops fixes",
+  "title": "My PIN or password won't work",
+  "tags": [
+   "Oops",
+   "Picture",
+   "Rule",
+   "2 min"
+  ],
+  "minutes": 2,
+  "steps": [
+   {
+    "raw": "\"Check the Caps Lock light. Passwords care about capitals.\"",
+    "text": "Check the Caps Lock light. Passwords care about capitals."
+   },
+   {
+    "raw": "\"Using the number keys on the right? Check Num Lock is on.\"",
+    "text": "Using the number keys on the right? Check Num Lock is on."
+   },
+   {
+    "raw": "\"Type slowly. Press the eye symbol to see what you typed.\"",
+    "text": "Type slowly. Press the eye symbol to see what you typed."
+   },
+   {
+    "raw": "\"Still not working? Stop guessing, because too many tries can lock it for a while. Call [Helper].\"",
+    "text": "Still not working? Stop guessing, because too many tries can lock it for a while. Call [Helper]."
+   }
+  ],
+  "try_it": "",
+  "try_it_condition": "",
+  "check": null,
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "6.4",
+  "part": 6,
+  "part_title": "Oops fixes",
+  "title": "The screen went black after unplugging the TV",
+  "tags": [
+   "Oops",
+   "Real",
+   "2 min"
+  ],
+  "minutes": 2,
+  "steps": [
+   {
+    "raw": "\"Plug the TV cable back in. The picture shows on the TV again.\"",
+    "text": "Plug the TV cable back in. The picture shows on the TV again."
+   },
+   {
+    "raw": "\"Hold the Windows key and press P. Choose PC screen only.\"",
+    "text": "Hold the Windows key and press P. Choose PC screen only."
+   },
+   {
+    "raw": "\"Now unplug the cable.\"",
+    "text": "Now unplug the cable."
+   },
+   {
+    "raw": "\"No TV handy? Hold the power button until the computer turns off, then turn it on again.\"",
+    "text": "No TV handy? Hold the power button until the computer turns off, then turn it on again."
+   }
+  ],
+  "try_it": "",
+  "try_it_condition": "",
+  "check": null,
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "6.5",
+  "part": 6,
+  "part_title": "Oops fixes",
+  "title": "The taskbar disappeared",
+  "tags": [
+   "Oops",
+   "Real",
+   "2 min",
+   "Win 10/11"
+  ],
+  "minutes": 2,
+  "steps": [
+   {
+    "raw": "\"Move the mouse to the very bottom of the screen. If the taskbar pops up, it is set to hide itself.\"",
+    "text": "Move the mouse to the very bottom of the screen. If the taskbar pops up, it is set to hide itself."
+   },
+   {
+    "raw": "\"A web page filling the whole screen? Press F11 or Esc.\"",
+    "text": "A web page filling the whole screen? Press F11 or Esc."
+   },
+   {
+    "raw": "\"To keep the taskbar showing, right-click it, choose Taskbar settings, and turn off Automatically hide the taskbar.\"",
+    "text": "To keep the taskbar showing, right-click it, choose Taskbar settings, and turn off Automatically hide the taskbar."
+   },
+   {
+    "raw": "\"Still missing? Restart the computer.\"",
+    "text": "Still missing? Restart the computer."
+   }
+  ],
+  "try_it": "",
+  "try_it_condition": "",
+  "check": null,
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "6.6",
+  "part": 6,
+  "part_title": "Oops fixes",
+  "title": "A window is too big or off the edge",
+  "tags": [
+   "Oops",
+   "Real",
+   "1 min"
+  ],
+  "minutes": 1,
+  "steps": [
+   {
+    "raw": "\"Double-click the bar along the top of the window. It fills the screen neatly.\"",
+    "text": "Double-click the bar along the top of the window. It fills the screen neatly."
+   },
+   {
+    "raw": "\"Can't reach the top bar? Click inside the window, hold the Windows key and press the Up arrow.\"",
+    "text": "Can't reach the top bar? Click inside the window, hold the Windows key and press the Up arrow."
+   },
+   {
+    "raw": "\"Still stuck? Close the app and open it again.\"",
+    "text": "Still stuck? Close the app and open it again."
+   }
+  ],
+  "try_it": "",
+  "try_it_condition": "",
+  "check": null,
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "6.7",
+  "part": 6,
+  "part_title": "Oops fixes",
+  "title": "No sound",
+  "tags": [
+   "Oops",
+   "Real",
+   "2 min"
+  ],
+  "minutes": 2,
+  "steps": [
+   {
+    "raw": "\"Click the speaker by the clock. If it shows an X, click to turn the sound on, then move the slider up.\"",
+    "text": "Click the speaker by the clock. If it shows an X, click to turn the sound on, then move the slider up."
+   },
+   {
+    "raw": "\"Check where the sound is going: speakers, headphones or the TV. Pick the right one.\"",
+    "text": "Check where the sound is going: speakers, headphones or the TV. Pick the right one."
+   },
+   {
+    "raw": "\"Videos have their own volume button. Check that too.\"",
+    "text": "Videos have their own volume button. Check that too."
+   },
+   {
+    "raw": "\"Check the speakers are switched on, or the headphones are plugged in all the way.\"",
+    "text": "Check the speakers are switched on, or the headphones are plugged in all the way."
+   },
+   {
+    "raw": "\"Still nothing? Restart the computer.\"",
+    "text": "Still nothing? Restart the computer."
+   }
+  ],
+  "try_it": "",
+  "try_it_condition": "",
+  "check": null,
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "6.8",
+  "part": 6,
+  "part_title": "Oops fixes",
+  "title": "The printer says \"offline\"",
+  "tags": [
+   "Oops",
+   "Real",
+   "Rule",
+   "2 min",
+   "Shows if a printer is installed"
+  ],
+  "minutes": 2,
+  "steps": [
+   {
+    "raw": "\"Turn the printer off, wait 30 seconds and turn it on again.\"",
+    "text": "Turn the printer off, wait 30 seconds and turn it on again."
+   },
+   {
+    "raw": "\"Check the cable, or that the printer's Wi-Fi light is on.\"",
+    "text": "Check the cable, or that the printer's Wi-Fi light is on."
+   },
+   {
+    "raw": "\"Restart the computer.\"",
+    "text": "Restart the computer."
+   },
+   {
+    "raw": "\"Still offline? Call [Helper]. Never call a printer help number found by searching the internet.\"",
+    "text": "Still offline? Call [Helper]. Never call a printer help number found by searching the internet."
+   }
+  ],
+  "try_it": "",
+  "try_it_condition": "",
+  "check": null,
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "6.9",
+  "part": 6,
+  "part_title": "Oops fixes",
+  "title": "No internet",
+  "tags": [
+   "Oops",
+   "Real",
+   "Rule",
+   "2 min"
+  ],
+  "minutes": 2,
+  "steps": [
+   {
+    "raw": "\"Look by the clock. An airplane symbol? Click it to turn Airplane mode off.\"",
+    "text": "Look by the clock. An airplane symbol? Click it to turn Airplane mode off."
+   },
+   {
+    "raw": "\"A cross or globe on the Wi-Fi symbol? Click it and choose your network.\"",
+    "text": "A cross or globe on the Wi-Fi symbol? Click it and choose your network."
+   },
+   {
+    "raw": "\"Restart the router: unplug it, wait 30 seconds, plug it back in, then wait 2 minutes.\"",
+    "text": "Restart the router: unplug it, wait 30 seconds, plug it back in, then wait 2 minutes."
+   },
+   {
+    "raw": "\"Restart the computer.\"",
+    "text": "Restart the computer."
+   },
+   {
+    "raw": "\"Still nothing? Call [Helper], or your internet company on the number printed on your bill.\"",
+    "text": "Still nothing? Call [Helper], or your internet company on the number printed on your bill."
+   }
+  ],
+  "try_it": "",
+  "try_it_condition": "",
+  "check": null,
+  "rule": "",
+  "note": "",
+  "win": ""
+ },
+ {
+  "id": "6.10",
+  "part": 6,
+  "part_title": "Oops fixes",
+  "title": "The computer is frozen",
+  "tags": [
+   "Oops",
+   "Picture",
+   "2 min"
+  ],
+  "minutes": 2,
+  "steps": [
+   {
+    "raw": "\"Wait a minute or two. It may just be busy.\"",
+    "text": "Wait a minute or two. It may just be busy."
+   },
+   {
+    "raw": "\"If it says Working on updates, it isn't frozen. Leave it.\"",
+    "text": "If it says Working on updates, it isn't frozen. Leave it."
+   },
+   {
+    "raw": "\"Only one app stuck? Lesson 5.2 shows how to close it.\"",
+    "text": "Only one app stuck? Lesson 5.2 shows how to close it."
+   },
+   {
+    "raw": "\"Nothing moves at all? Hold the power button for about 10 seconds until it turns off. Wait a moment, then turn it on.\"",
+    "text": "Nothing moves at all? Hold the power button for about 10 seconds until it turns off. Wait a moment, then turn it on."
+   },
+   {
+    "raw": "\"If it freezes often, tell [Helper].\"",
+    "text": "If it freezes often, tell [Helper]."
+   }
+  ],
+  "try_it": "",
+  "try_it_condition": "",
+  "check": null,
+  "rule": "",
+  "note": "",
+  "win": ""
+ }
+]

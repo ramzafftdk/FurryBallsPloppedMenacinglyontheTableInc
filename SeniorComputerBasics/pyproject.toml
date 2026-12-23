@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "computer-basics"
+version = "0.1.0"
+description = "Computer Basics: a calm, offline Windows tutor for seniors (Windows basics + scam safety)"
+requires-python = ">=3.12"
+dependencies = [
+    "PySide6-Essentials>=6.7",
+    "comtypes>=1.4",
+    "psutil",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.gui-scripts]
+computer-basics = "computer_basics.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+computer_basics = ["content/*.json", "content/*.png", "content/*.ico"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
