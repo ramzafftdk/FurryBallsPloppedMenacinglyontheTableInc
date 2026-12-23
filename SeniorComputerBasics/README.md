@@ -12,7 +12,18 @@ wheel or the arrow keys. Every screen has a "How to get around" key along the bo
 The curriculum lives in the Claude Doc "Senior Computer Basics Curriculum":
 https://claude.ai/artifact/QCj57PVP8S6MREJK5JnUDZ
 
-## Run it
+## Install on Windows
+
+Download `ComputerBasics-Setup-<version>.exe` from the
+[Releases page](https://github.com/ramzafftdk/FurryBallsPloppedMenacinglyontheTableInc/releases) and open it.
+It installs for the current Windows user (no administrator password) and adds a desktop icon.
+Windows may say "Windows protected your PC" because the installer isn't signed: click **More info**, then **Run anyway**.
+
+The installer is built on GitHub with `packaging/build-windows.ps1` (PyInstaller, then Inno Setup) every time this
+folder changes. To build it yourself on Windows, install Python 3.12+ and Inno Setup 6, run
+`python -m pip install -e . pyinstaller`, then `packaging\build-windows.ps1`.
+
+## Run it from the source code
 
 - Double-click **Computer Basics.lnk** in this folder, or run:
   `.venv\Scripts\pythonw.exe -I -X utf8 -m computer_basics`
@@ -61,6 +72,6 @@ Nothing is sent anywhere, and the app needs no internet connection.
 - Fraud-reporting presets (US, Canada, Australia, UK) must be checked before anyone relies on them. They appear
   on the doc's "Check before final content" list with the other Windows details to confirm on real machines.
 - Camera detection also counts "Imaging" devices, so some scanners may show the camera lessons.
-- There is no installer and no code signing yet. To give the app to someone else, it needs packaging and signing,
-  so Windows doesn't show "Windows protected your PC".
+- The installer isn't code-signed, so Windows shows "Windows protected your PC" the first time it's opened
+  (More info, then Run anyway). Signing needs a paid code-signing certificate.
 - Nobody has clicked through it on screen yet, and a senior hasn't tried it. Do that before changing more.
