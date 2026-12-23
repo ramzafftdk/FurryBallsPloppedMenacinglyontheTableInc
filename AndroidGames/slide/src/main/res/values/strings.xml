@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Slide Puzzle</string>
+    <string name="hint">Tap a tile in line with the gap to slide it</string>
+    <string name="size">Size: %1$d × %1$d</string>
+    <plurals name="solved">
+        <item quantity="one">Solved in %1$d move!</item>
+        <item quantity="other">Solved in %1$d moves!</item>
+    </plurals>
+</resources>

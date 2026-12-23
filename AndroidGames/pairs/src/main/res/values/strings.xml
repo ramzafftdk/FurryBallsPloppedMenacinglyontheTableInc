@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Memory Pairs</string>
+    <string name="hint">Turn over two cards at a time to find the pairs</string>
+    <plurals name="won">
+        <item quantity="one">All pairs found in %1$d move!</item>
+        <item quantity="other">All pairs found in %1$d moves!</item>
+    </plurals>
+</resources>

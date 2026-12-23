@@ -1,0 +1,7 @@
+<resources>
+    <string name="new_game">New game</string>
+    <string name="moves">Moves: %1$d</string>
+    <string name="best">Best: %1$d</string>
+    <string name="best_none">Best: –</string>
+    <string name="new_best">New best!</string>
+</resources>
