@@ -22,7 +22,7 @@ import io.github.ramzafftdk.games.common.R as CommonR
 class WordSearchView(context: Context) : GameView(context) {
     private val prefs = context.getSharedPreferences("settings", Context.MODE_PRIVATE)
     private var level = Level.entries.getOrElse(prefs.getInt("wordsearch_level", 0)) { Level.EASY }
-    private var puzzle = WordSearch.make(level, Random.Default)
+    private var puzzle = WordSearch.make(level, Random.Default, nextTheme())
     /** Words found so far, in the order they were found (which picks their colour). */
     private val found = ArrayList<PlacedWord>()
     private val stopwatch = Stopwatch()
@@ -111,7 +111,7 @@ class WordSearchView(context: Context) : GameView(context) {
     override fun onDraw(canvas: Canvas) {
         canvas.drawColor(Palette.BACKGROUND)
         val bestValue = best().value
-        val stats = context.getString(R.string.theme, puzzle.theme) + "     " +
+        val stats = context.getString(R.string.theme, Themes.number(puzzle.theme), puzzle.theme) + "     " +
             context.getString(CommonR.string.time, formatTime(stopwatch.seconds)) + "     " +
             (if (bestValue == null) context.getString(CommonR.string.best_time_none) else context.getString(CommonR.string.best_time, formatTime(bestValue)))
         val (status, colour) = when {
@@ -239,7 +239,7 @@ class WordSearchView(context: Context) : GameView(context) {
     }
 
     private fun newGame() {
-        puzzle = WordSearch.make(level, Random.Default)
+        puzzle = WordSearch.make(level, Random.Default, nextTheme())
         found.clear()
         newBest = false
         dragging = false
@@ -247,6 +247,15 @@ class WordSearchView(context: Context) : GameView(context) {
         removeCallbacks(tick)
         onLayoutGame()
         if (resumed) startClock()
+    }
+
+    /** Works through every theme in a random order before any comes round again. */
+    private fun nextTheme(): Theme {
+        var played = prefs.getStringSet("wordsearch_played", null).orEmpty()
+        if (Themes.all.all { it.name in played }) played = emptySet()
+        val theme = Themes.next(played, Random.Default)
+        prefs.edit().putStringSet("wordsearch_played", played + theme.name).apply()
+        return theme
     }
 
     private fun startClock() {

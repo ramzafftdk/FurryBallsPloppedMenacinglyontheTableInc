@@ -1,6 +1,7 @@
 package io.github.ramzafftdk.games.wordsearch
 
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -9,14 +10,34 @@ import kotlin.random.Random
 class WordSearchTest {
     @Test
     fun themeWordsAreUsable() {
+        assertTrue(Themes.all.size >= 100)
+        assertEquals(Themes.all.size, Themes.all.map { it.name }.toSet().size)
         for (theme in Themes.all) {
             assertTrue(theme.name, theme.words.size >= Level.HARD.words + 4)
             assertEquals(theme.name, theme.words.size, theme.words.toSet().size)
             for (word in theme.words) {
                 assertTrue(word, word.all { it in 'A'..'Z' })
                 assertTrue(word, word.length in 3..Level.EASY.size)
+                // A word hidden inside another (RAIN in RAINBOW) would show up twice in the grid.
+                for (other in theme.words) {
+                    if (other != word) assertFalse("${theme.name}: $word in $other", other.contains(word) || other.contains(word.reversed()))
+                }
             }
         }
+    }
+
+    @Test
+    fun everyThemeComesUpBeforeAnyRepeats() {
+        val random = Random(7)
+        val played = HashSet<String>()
+        repeat(Themes.all.size) {
+            val theme = Themes.next(played, random)
+            assertTrue(theme.name, played.add(theme.name))
+        }
+        assertEquals(Themes.all.size, played.size)
+        assertTrue(Themes.next(played, random).name in played)
+        assertEquals(1, Themes.number(Themes.all.first().name))
+        assertEquals(Themes.all.size, Themes.number(Themes.all.last().name))
     }
 
     @Test

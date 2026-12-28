@@ -11,7 +11,7 @@ has no ads, asks for no permissions and is under 50 KB.
 | **Chess** | Play White against the phone (easy or hard), or pass the phone between two players. Tap a piece, then where it should go. Castling, en passant, promotion and the draw rules are all there, and Undo takes a move back. | [chess.apk](apk/chess.apk) |
 | **Checkers** | Play Red against the phone (easy or hard) or another person. Standard rules: jumping is compulsory, a run of jumps is one move, and men that reach the far side become kings. | [checkers.apk](apk/checkers.apk) |
 | **Sudoku** | Fill the grid so every row, column and box has 1 to 9. A new puzzle every time, each with exactly one answer, in easy, medium or hard. Pencil notes, undo, and numbers that clash turn red. | [sudoku.apk](apk/sudoku.apk) |
-| **Word Search** | Find the hidden words by dragging from the first letter to the last. Ten themes. Easy hides words across, down and diagonally; hard uses a bigger grid with words in any direction, backwards too. | [wordsearch.apk](apk/wordsearch.apk) |
+| **Word Search** | Find the hidden words by dragging from the first letter to the last. 113 numbered puzzles, each with its own theme (birds, capital cities, desserts, dances and more), played in a shuffled order with no repeats until you've seen them all. Easy hides words across, down and diagonally; hard uses a bigger grid with words in any direction, backwards too. | [wordsearch.apk](apk/wordsearch.apk) |
 
 Each game remembers your best score, best time or wins against the phone. They need Android 8.0 or newer.
 
