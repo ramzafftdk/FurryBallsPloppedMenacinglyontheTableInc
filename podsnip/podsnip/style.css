@@ -1,0 +1,47 @@
+.video-area {
+  background-color: #0b0b0e;
+  border-radius: 12px;
+}
+.timecode {
+  font-family: monospace;
+  font-feature-settings: "tnum";
+}
+.big-play {
+  min-width: 44px;
+  min-height: 44px;
+}
+.range-card,
+.export-card {
+  padding: 10px 12px;
+}
+.range-card entry {
+  min-width: 0;
+}
+.editor-sidebar {
+  border-left: 1px solid alpha(currentColor, 0.12);
+}
+.transcript-list {
+  background: transparent;
+}
+.transcript-list row {
+  border-radius: 8px;
+  margin: 1px 6px;
+}
+.transcript-list row.current {
+  background-color: alpha(@accent_bg_color, 0.18);
+}
+.transcript-list row:selected {
+  background-color: alpha(@accent_bg_color, 0.32);
+}
+.transcript-time {
+  font-family: monospace;
+  font-size: 0.85em;
+  opacity: 0.65;
+  margin-top: 1px;
+}
+.show-cover {
+  border-radius: 10px;
+}
+.timeline {
+  margin-top: 2px;
+}

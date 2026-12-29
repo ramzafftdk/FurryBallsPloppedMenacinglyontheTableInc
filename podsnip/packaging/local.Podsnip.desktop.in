@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Podsnip
+GenericName=Podcast Clipper
+Comment=Catalog podcasts and cut shareable clips from any audio or video file
+Exec=@BIN@ %F
+Icon=local.Podsnip
+Terminal=false
+Categories=AudioVideo;Audio;Video;AudioVideoEditing;
+Keywords=podcast;clip;audio;video;cut;trim;captions;rss;
+StartupWMClass=local.Podsnip

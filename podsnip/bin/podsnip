@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Launch Podsnip. If the optional transcription environment exists
+# (~/.local/share/podsnip/venv, see README), it is used automatically.
+set -euo pipefail
+HERE="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")/.." && pwd)"
+VENV="${XDG_DATA_HOME:-$HOME/.local/share}/podsnip/venv"
+PY=python3
+if [[ -x "$VENV/bin/python" ]]; then PY="$VENV/bin/python"; fi
+export PYTHONPATH="$HERE${PYTHONPATH:+:$PYTHONPATH}"
+if [[ "${1:-}" == "clip" ]]; then
+  shift
+  exec "$PY" -m podsnip.cli "$@"
+fi
+exec "$PY" -m podsnip "$@"
